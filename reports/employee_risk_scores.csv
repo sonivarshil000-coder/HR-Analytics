@@ -1,0 +1,1471 @@
+EmployeeID,Department,JobRole,AttritionProbability,RiskScore,RiskCategory,ScoringBasis
+EMP-0001,Sales,Sales Executive,0.9050542521912338,90.5,High Risk,Out-of-fold exploratory estimate
+EMP-0002,Research & Development,Research Scientist,0.07636319863556246,7.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0003,Research & Development,Laboratory Technician,0.8307403711601521,83.1,High Risk,Out-of-fold exploratory estimate
+EMP-0004,Research & Development,Research Scientist,0.5588755683890517,55.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0005,Research & Development,Laboratory Technician,0.493743728542602,49.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0006,Research & Development,Laboratory Technician,0.3161781074708263,31.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0007,Research & Development,Laboratory Technician,0.5364815190411345,53.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0008,Research & Development,Laboratory Technician,0.4123319751484585,41.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0009,Research & Development,Manufacturing Director,0.244472845368069,24.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0010,Research & Development,Healthcare Representative,0.3581360075399777,35.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0011,Research & Development,Laboratory Technician,0.17443546088231063,17.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0012,Research & Development,Laboratory Technician,0.3257569688628881,32.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0013,Research & Development,Research Scientist,0.3213486614459102,32.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0014,Research & Development,Laboratory Technician,0.15238540018199484,15.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0015,Research & Development,Laboratory Technician,0.9642136261318861,96.4,High Risk,Out-of-fold exploratory estimate
+EMP-0016,Research & Development,Manufacturing Director,0.06532444673659592,6.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0017,Research & Development,Research Scientist,0.39797779730181054,39.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0018,Research & Development,Laboratory Technician,0.7028297079266337,70.3,High Risk,Out-of-fold exploratory estimate
+EMP-0019,Sales,Manager,0.13342344264132688,13.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0020,Research & Development,Research Scientist,0.4485770076711992,44.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0021,Research & Development,Manufacturing Director,0.014268012247691992,1.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0022,Sales,Sales Representative,0.7700333656039071,77.0,High Risk,Out-of-fold exploratory estimate
+EMP-0023,Research & Development,Research Director,0.03800749270375854,3.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0024,Research & Development,Research Scientist,0.36843653638638707,36.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0025,Research & Development,Research Scientist,0.3967114371965653,39.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0026,Research & Development,Manager,0.0017542937136900165,0.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0027,Research & Development,Research Scientist,0.9328073796101319,93.3,High Risk,Out-of-fold exploratory estimate
+EMP-0028,Sales,Sales Executive,0.3954243511637302,39.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0029,Research & Development,Healthcare Representative,0.05971038728361305,6.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0030,Sales,Manager,0.20634376305615484,20.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0031,Research & Development,Laboratory Technician,0.4169372822147677,41.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0032,Research & Development,Healthcare Representative,0.10051762310926401,10.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0033,Research & Development,Laboratory Technician,0.5206158680186724,52.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0034,Sales,Sales Representative,0.059114894408910976,5.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0035,Research & Development,Research Scientist,0.6572110669910284,65.7,High Risk,Out-of-fold exploratory estimate
+EMP-0036,Research & Development,Research Scientist,0.009281705241293353,0.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0037,Sales,Sales Representative,0.9335593617960137,93.4,High Risk,Out-of-fold exploratory estimate
+EMP-0038,Sales,Sales Representative,0.18813203882683127,18.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0039,Research & Development,Research Scientist,0.7102569493775055,71.0,High Risk,Out-of-fold exploratory estimate
+EMP-0040,Sales,Sales Executive,0.1806684735945645,18.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0041,Research & Development,Laboratory Technician,0.25825588395871757,25.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0042,Research & Development,Laboratory Technician,0.15642377665273802,15.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0043,Research & Development,Laboratory Technician,0.9740318644474423,97.4,High Risk,Out-of-fold exploratory estimate
+EMP-0044,Sales,Sales Executive,0.12980697753185738,13.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0045,Research & Development,Laboratory Technician,0.23202700877841004,23.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0046,Research & Development,Research Director,0.08980904352632355,9.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0047,Sales,Sales Executive,0.5593837401864657,55.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0048,Research & Development,Research Scientist,0.6572237816860831,65.7,High Risk,Out-of-fold exploratory estimate
+EMP-0049,Sales,Sales Executive,0.6942742524570844,69.4,High Risk,Out-of-fold exploratory estimate
+EMP-0050,Research & Development,Laboratory Technician,0.09556453088897511,9.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0051,Research & Development,Laboratory Technician,0.8802470206051384,88.0,High Risk,Out-of-fold exploratory estimate
+EMP-0052,Research & Development,Laboratory Technician,0.9434526576311099,94.3,High Risk,Out-of-fold exploratory estimate
+EMP-0053,Sales,Sales Executive,0.744570185525672,74.5,High Risk,Out-of-fold exploratory estimate
+EMP-0054,Research & Development,Healthcare Representative,0.2655707870399798,26.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0055,Sales,Sales Executive,0.815448182053307,81.5,High Risk,Out-of-fold exploratory estimate
+EMP-0056,Research & Development,Research Director,0.18747073689584376,18.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0057,Sales,Sales Executive,0.19124597700583384,19.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0058,Research & Development,Laboratory Technician,0.842930890732067,84.3,High Risk,Out-of-fold exploratory estimate
+EMP-0059,Research & Development,Laboratory Technician,0.015300158841993984,1.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0060,Research & Development,Manufacturing Director,0.0323892115427715,3.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0061,Research & Development,Manufacturing Director,0.5030704709346406,50.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0062,Research & Development,Laboratory Technician,0.5023183247023462,50.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0063,Research & Development,Research Director,0.7157751801353631,71.6,High Risk,Out-of-fold exploratory estimate
+EMP-0064,Sales,Sales Executive,0.5783868252346406,57.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0065,Research & Development,Healthcare Representative,0.07793532752301861,7.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0066,Research & Development,Manager,0.05031155380248108,5.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0067,Research & Development,Manufacturing Director,0.5260454614537227,52.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0068,Research & Development,Research Scientist,0.05483969134227326,5.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0069,Research & Development,Research Scientist,0.47505042511847645,47.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0070,Research & Development,Research Scientist,0.7931788946191942,79.3,High Risk,Out-of-fold exploratory estimate
+EMP-0071,Sales,Sales Executive,0.6709851950598966,67.1,High Risk,Out-of-fold exploratory estimate
+EMP-0072,Research & Development,Research Scientist,0.019575353590714654,2.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0073,Research & Development,Research Scientist,0.5115446626319365,51.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0074,Research & Development,Research Scientist,0.03321451247365555,3.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0075,Research & Development,Laboratory Technician,0.30355529874464393,30.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0076,Research & Development,Manufacturing Director,0.03406063339238957,3.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0077,Sales,Sales Executive,0.31583421682621976,31.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0078,Research & Development,Research Director,0.1842222920556237,18.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0079,Research & Development,Research Director,0.26732662276106806,26.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0080,Human Resources,Human Resources,0.6449877224920201,64.5,High Risk,Out-of-fold exploratory estimate
+EMP-0081,Research & Development,Laboratory Technician,0.6414823980196296,64.1,High Risk,Out-of-fold exploratory estimate
+EMP-0082,Research & Development,Research Scientist,0.1769017866502027,17.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0083,Sales,Sales Executive,0.035577525743147126,3.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0084,Research & Development,Research Scientist,0.04503555010551433,4.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0085,Research & Development,Manufacturing Director,0.08399912157016183,8.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0086,Research & Development,Manufacturing Director,0.1928289675729271,19.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0087,Sales,Sales Representative,0.8532192732827067,85.3,High Risk,Out-of-fold exploratory estimate
+EMP-0088,Research & Development,Laboratory Technician,0.06408717852365006,6.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0089,Research & Development,Healthcare Representative,0.050628514601227234,5.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0090,Sales,Sales Executive,0.17007268012481078,17.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0091,Research & Development,Healthcare Representative,0.3582043141848587,35.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0092,Sales,Sales Executive,0.6459650771351827,64.6,High Risk,Out-of-fold exploratory estimate
+EMP-0093,Sales,Sales Executive,0.22902013253746997,22.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0094,Research & Development,Healthcare Representative,0.5027810605246285,50.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0095,Sales,Sales Executive,0.3764204043698373,37.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0096,Research & Development,Research Director,0.3909142708662749,39.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0097,Sales,Sales Executive,0.4080811906300968,40.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0098,Sales,Sales Executive,0.06485776002587647,6.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0099,Sales,Sales Executive,0.5369991372862403,53.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0100,Research & Development,Laboratory Technician,0.21766198508132673,21.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0101,Human Resources,Human Resources,0.6193649429115196,61.9,High Risk,Out-of-fold exploratory estimate
+EMP-0102,Research & Development,Research Scientist,0.5773265100367342,57.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0103,Research & Development,Laboratory Technician,0.9470762594674367,94.7,High Risk,Out-of-fold exploratory estimate
+EMP-0104,Research & Development,Research Scientist,0.06515408921138233,6.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0105,Research & Development,Healthcare Representative,0.004782974427856791,0.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0106,Human Resources,Manager,0.0018459537725121701,0.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0107,Research & Development,Research Director,0.25655056574788043,25.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0108,Sales,Sales Executive,0.8595685681676793,86.0,High Risk,Out-of-fold exploratory estimate
+EMP-0109,Research & Development,Research Scientist,0.0873089035490252,8.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0110,Research & Development,Laboratory Technician,0.8336042008861709,83.4,High Risk,Out-of-fold exploratory estimate
+EMP-0111,Research & Development,Healthcare Representative,0.6344969591922904,63.4,High Risk,Out-of-fold exploratory estimate
+EMP-0112,Research & Development,Laboratory Technician,0.8635283885426415,86.4,High Risk,Out-of-fold exploratory estimate
+EMP-0113,Human Resources,Manager,0.01630495911690591,1.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0114,Research & Development,Laboratory Technician,0.33534018947824,33.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0115,Research & Development,Research Scientist,0.1468381703629994,14.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0116,Sales,Sales Executive,0.11356888170412402,11.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0117,Research & Development,Manager,0.15414418186010964,15.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0118,Sales,Sales Executive,0.09478681436313481,9.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0119,Research & Development,Laboratory Technician,0.2561158596454601,25.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0120,Sales,Manager,0.27370680978955725,27.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0121,Research & Development,Research Scientist,0.23035538526923566,23.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0122,Sales,Sales Executive,0.08827175641714065,8.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0123,Research & Development,Research Scientist,0.7939290429736328,79.4,High Risk,Out-of-fold exploratory estimate
+EMP-0124,Research & Development,Research Director,0.09539716581019682,9.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0125,Sales,Sales Executive,0.9180534788750936,91.8,High Risk,Out-of-fold exploratory estimate
+EMP-0126,Research & Development,Research Scientist,0.31524155513382696,31.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0127,Research & Development,Healthcare Representative,0.2290363586474093,22.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0128,Sales,Sales Representative,0.9768988805224947,97.7,High Risk,Out-of-fold exploratory estimate
+EMP-0129,Research & Development,Laboratory Technician,0.49352333042635776,49.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0130,Research & Development,Manufacturing Director,0.05712601910750737,5.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0131,Research & Development,Research Scientist,0.2196741137410907,22.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0132,Sales,Sales Executive,0.2832586504395764,28.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0133,Sales,Sales Executive,0.9354298546020463,93.5,High Risk,Out-of-fold exploratory estimate
+EMP-0134,Sales,Sales Executive,0.22234262616043993,22.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0135,Human Resources,Human Resources,0.12839098093729515,12.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0136,Research & Development,Manufacturing Director,0.15496897321941294,15.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0137,Research & Development,Manufacturing Director,0.3260786671026174,32.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0138,Sales,Sales Executive,0.03774421401709704,3.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0139,Sales,Sales Executive,0.5879089007878575,58.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0140,Human Resources,Human Resources,0.43616609168284126,43.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0141,Research & Development,Laboratory Technician,0.6843070106493039,68.4,High Risk,Out-of-fold exploratory estimate
+EMP-0142,Research & Development,Research Scientist,0.2930977900748215,29.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0143,Research & Development,Research Scientist,0.5541587115267257,55.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0144,Research & Development,Research Scientist,0.2563943219455749,25.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0145,Sales,Sales Executive,0.023140202585172583,2.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0146,Research & Development,Research Scientist,0.2444180853118524,24.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0147,Research & Development,Laboratory Technician,0.3458988007123616,34.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0148,Research & Development,Manager,0.2392207147832955,23.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0149,Research & Development,Laboratory Technician,0.24126578433168658,24.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0150,Research & Development,Laboratory Technician,0.6164631583698164,61.6,High Risk,Out-of-fold exploratory estimate
+EMP-0151,Research & Development,Research Scientist,0.22966138443970366,23.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0152,Sales,Sales Executive,0.09880228319109026,9.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0153,Sales,Sales Representative,0.9138720172403462,91.4,High Risk,Out-of-fold exploratory estimate
+EMP-0154,Research & Development,Laboratory Technician,0.2696749867312545,27.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0155,Sales,Sales Executive,0.4092563668259119,40.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0156,Research & Development,Manufacturing Director,0.0029288939054159225,0.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0157,Research & Development,Manufacturing Director,0.20337465730290577,20.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0158,Research & Development,Research Scientist,0.7874952038912278,78.7,High Risk,Out-of-fold exploratory estimate
+EMP-0159,Sales,Sales Executive,0.16400982625584543,16.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0160,Sales,Sales Representative,0.4669009381054355,46.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0161,Research & Development,Research Scientist,0.04679683085820709,4.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0162,Research & Development,Research Scientist,0.07014660808401833,7.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0163,Research & Development,Research Scientist,0.31358626985123594,31.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0164,Research & Development,Healthcare Representative,0.14564719002928656,14.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0165,Research & Development,Research Scientist,0.41727886594304303,41.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0166,Research & Development,Manager,0.07226719358944925,7.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0167,Research & Development,Research Scientist,0.09911763001931699,9.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0168,Sales,Sales Executive,0.1294946217492125,12.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0169,Sales,Sales Executive,0.20996751691799326,21.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0170,Research & Development,Research Scientist,0.26828455073801694,26.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0171,Research & Development,Research Scientist,0.7609228927164653,76.1,High Risk,Out-of-fold exploratory estimate
+EMP-0172,Sales,Sales Representative,0.9852996417658366,98.5,High Risk,Out-of-fold exploratory estimate
+EMP-0173,Research & Development,Laboratory Technician,0.8404725961680116,84.0,High Risk,Out-of-fold exploratory estimate
+EMP-0174,Research & Development,Laboratory Technician,0.10115190532937947,10.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0175,Sales,Sales Executive,0.33061412502150794,33.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0176,Research & Development,Research Scientist,0.19326995627181576,19.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0177,Research & Development,Research Scientist,0.17091831267556032,17.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0178,Research & Development,Laboratory Technician,0.6344463067388798,63.4,High Risk,Out-of-fold exploratory estimate
+EMP-0179,Sales,Sales Executive,0.1244997555982281,12.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0180,Research & Development,Laboratory Technician,0.1711606977337953,17.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0181,Research & Development,Research Scientist,0.598075491593977,59.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0182,Research & Development,Research Scientist,0.22311306691228944,22.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0183,Sales,Sales Representative,0.8285453832312015,82.9,High Risk,Out-of-fold exploratory estimate
+EMP-0184,Research & Development,Laboratory Technician,0.23495373899072294,23.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0185,Research & Development,Manufacturing Director,0.024936935337221276,2.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0186,Research & Development,Research Scientist,0.015225781812663004,1.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0187,Research & Development,Manager,0.03923989809989727,3.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0188,Research & Development,Research Director,0.013599187543851728,1.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0189,Research & Development,Manufacturing Director,0.028600917065991414,2.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0190,Research & Development,Healthcare Representative,0.006092498403755775,0.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0191,Research & Development,Manager,0.041635094980190385,4.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0192,Research & Development,Research Scientist,0.052873706882873815,5.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0193,Research & Development,Manufacturing Director,0.9248586227687158,92.5,High Risk,Out-of-fold exploratory estimate
+EMP-0194,Research & Development,Research Scientist,0.0038767576328264334,0.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0195,Research & Development,Manager,0.12879599324973637,12.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0196,Research & Development,Research Scientist,0.6015443265044889,60.2,High Risk,Out-of-fold exploratory estimate
+EMP-0197,Research & Development,Laboratory Technician,0.8287743600658901,82.9,High Risk,Out-of-fold exploratory estimate
+EMP-0198,Research & Development,Manufacturing Director,0.0043381184234915415,0.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0199,Research & Development,Manufacturing Director,0.14681570898413424,14.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0200,Research & Development,Manufacturing Director,0.04914983780525323,4.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0201,Research & Development,Manufacturing Director,0.837082061153852,83.7,High Risk,Out-of-fold exploratory estimate
+EMP-0202,Research & Development,Manufacturing Director,0.005070813066867992,0.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0203,Research & Development,Research Scientist,0.1937934361709296,19.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0204,Research & Development,Laboratory Technician,0.8127664978923402,81.3,High Risk,Out-of-fold exploratory estimate
+EMP-0205,Research & Development,Healthcare Representative,0.7490616464010864,74.9,High Risk,Out-of-fold exploratory estimate
+EMP-0206,Sales,Sales Executive,0.05137267988188822,5.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0207,Research & Development,Research Scientist,0.3025399257464542,30.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0208,Research & Development,Laboratory Technician,0.6051777419081935,60.5,High Risk,Out-of-fold exploratory estimate
+EMP-0209,Research & Development,Healthcare Representative,0.07411559662258477,7.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0210,Research & Development,Healthcare Representative,0.025738236614566798,2.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0211,Sales,Sales Executive,0.23045852634061398,23.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0212,Research & Development,Manufacturing Director,0.09328884575576717,9.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0213,Sales,Sales Executive,0.12029758993186282,12.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0214,Research & Development,Research Director,0.056629004904802833,5.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0215,Research & Development,Research Scientist,0.5938849146132749,59.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0216,Sales,Manager,0.07106557903908775,7.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0217,Sales,Sales Executive,0.9217297652359562,92.2,High Risk,Out-of-fold exploratory estimate
+EMP-0218,Research & Development,Research Scientist,0.33263543621072766,33.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0219,Sales,Sales Executive,0.14817676073562808,14.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0220,Sales,Sales Executive,0.03617311082103204,3.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0221,Research & Development,Laboratory Technician,0.29964186317972064,30.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0222,Research & Development,Research Scientist,0.20764129456441893,20.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0223,Research & Development,Research Director,0.10850774191129815,10.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0224,Sales,Sales Executive,0.05042742614950993,5.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0225,Research & Development,Manufacturing Director,0.005497621378902578,0.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0226,Research & Development,Research Scientist,0.07902916170348588,7.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0227,Sales,Sales Representative,0.37719669392078425,37.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0228,Sales,Sales Executive,0.14347279695930065,14.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0229,Sales,Sales Executive,0.17377490733975398,17.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0230,Research & Development,Research Scientist,0.8021218433615811,80.2,High Risk,Out-of-fold exploratory estimate
+EMP-0231,Research & Development,Laboratory Technician,0.36880053875301,36.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0232,Research & Development,Manager,0.03167482742443898,3.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0233,Human Resources,Human Resources,0.36180928719891914,36.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0234,Sales,Manager,0.0018757556912614838,0.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0235,Research & Development,Laboratory Technician,0.7364727682907303,73.6,High Risk,Out-of-fold exploratory estimate
+EMP-0236,Sales,Manager,0.021354461380319052,2.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0237,Research & Development,Laboratory Technician,0.3144868965222611,31.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0238,Sales,Manager,0.7198687306965932,72.0,High Risk,Out-of-fold exploratory estimate
+EMP-0239,Sales,Sales Representative,0.30311170791075254,30.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0240,Research & Development,Laboratory Technician,0.7557443089217886,75.6,High Risk,Out-of-fold exploratory estimate
+EMP-0241,Research & Development,Laboratory Technician,0.13153656611209555,13.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0242,Sales,Sales Executive,0.041982354116241266,4.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0243,Research & Development,Research Scientist,0.20954317829116392,21.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0244,Research & Development,Research Scientist,0.4032141521205551,40.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0245,Research & Development,Manager,0.04747352950102246,4.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0246,Research & Development,Research Director,0.1911402622148774,19.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0247,Research & Development,Research Scientist,0.10815823898017723,10.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0248,Research & Development,Manufacturing Director,0.34670926270671165,34.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0249,Research & Development,Research Scientist,0.2493972205123199,24.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0250,Research & Development,Manufacturing Director,0.2349998111039531,23.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0251,Research & Development,Manufacturing Director,0.28163050735749795,28.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0252,Research & Development,Healthcare Representative,0.568512488409757,56.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0253,Research & Development,Research Scientist,0.10673775220900152,10.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0254,Research & Development,Research Scientist,0.5212318011620671,52.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0255,Sales,Sales Executive,0.049895238788042036,5.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0256,Research & Development,Manufacturing Director,0.07075085246274448,7.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0257,Research & Development,Laboratory Technician,0.5889949136683029,58.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0258,Research & Development,Research Director,0.010507351656583303,1.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0259,Research & Development,Research Scientist,0.45853971705978747,45.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0260,Research & Development,Laboratory Technician,0.7873843332318798,78.7,High Risk,Out-of-fold exploratory estimate
+EMP-0261,Research & Development,Laboratory Technician,0.5615566327562941,56.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0262,Sales,Sales Executive,0.026463492009932723,2.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0263,Research & Development,Laboratory Technician,0.6979316410714456,69.8,High Risk,Out-of-fold exploratory estimate
+EMP-0264,Sales,Manager,0.8843425336652203,88.4,High Risk,Out-of-fold exploratory estimate
+EMP-0265,Research & Development,Laboratory Technician,0.7461203071441319,74.6,High Risk,Out-of-fold exploratory estimate
+EMP-0266,Sales,Sales Executive,0.42702781249699956,42.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0267,Research & Development,Healthcare Representative,0.2254516176129767,22.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0268,Research & Development,Healthcare Representative,0.007482599905941622,0.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0269,Research & Development,Healthcare Representative,0.21829065518566573,21.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0270,Research & Development,Laboratory Technician,0.04229634031944528,4.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0271,Research & Development,Manager,0.5565628192596633,55.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0272,Research & Development,Manager,0.42938603561654737,42.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0273,Research & Development,Research Scientist,0.020657700062984192,2.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0274,Sales,Sales Executive,0.0940901822469111,9.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0275,Research & Development,Research Scientist,0.29332684327600456,29.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0276,Research & Development,Research Director,0.017748881894475894,1.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0277,Research & Development,Manager,0.16213629728285214,16.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0278,Sales,Sales Executive,0.5583494144036132,55.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0279,Research & Development,Manufacturing Director,0.02537923042071216,2.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0280,Research & Development,Research Director,0.012505560931103969,1.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0281,Research & Development,Research Director,0.03903971565137245,3.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0282,Sales,Sales Executive,0.12020416768608377,12.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0283,Sales,Sales Executive,0.14716099409927802,14.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0284,Research & Development,Laboratory Technician,0.4377013721124549,43.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0285,Research & Development,Healthcare Representative,0.910069395282511,91.0,High Risk,Out-of-fold exploratory estimate
+EMP-0286,Research & Development,Research Scientist,0.09674632090934067,9.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0287,Research & Development,Laboratory Technician,0.7578347175233452,75.8,High Risk,Out-of-fold exploratory estimate
+EMP-0288,Research & Development,Healthcare Representative,0.13939667234459288,13.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0289,Research & Development,Laboratory Technician,0.8106466794329944,81.1,High Risk,Out-of-fold exploratory estimate
+EMP-0290,Research & Development,Research Scientist,0.027546462001687495,2.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0291,Research & Development,Research Director,0.80379259638378,80.4,High Risk,Out-of-fold exploratory estimate
+EMP-0292,Research & Development,Research Scientist,0.7869266514512829,78.7,High Risk,Out-of-fold exploratory estimate
+EMP-0293,Sales,Sales Representative,0.3993036396274055,39.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0294,Sales,Sales Executive,0.9236546132332232,92.4,High Risk,Out-of-fold exploratory estimate
+EMP-0295,Research & Development,Research Scientist,0.6284806917338437,62.8,High Risk,Out-of-fold exploratory estimate
+EMP-0296,Sales,Sales Executive,0.8453333691526231,84.5,High Risk,Out-of-fold exploratory estimate
+EMP-0297,Research & Development,Laboratory Technician,0.6433853752053416,64.3,High Risk,Out-of-fold exploratory estimate
+EMP-0298,Sales,Sales Executive,0.26019077200749674,26.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0299,Research & Development,Laboratory Technician,0.21253684610185475,21.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0300,Research & Development,Manufacturing Director,0.08920153640525133,8.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0301,Sales,Manager,0.05801535573955986,5.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0302,Sales,Sales Representative,0.8104106489326894,81.0,High Risk,Out-of-fold exploratory estimate
+EMP-0303,Research & Development,Healthcare Representative,0.09050961509394315,9.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0304,Sales,Sales Executive,0.5462506224349981,54.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0305,Research & Development,Healthcare Representative,0.005673128624081631,0.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0306,Research & Development,Laboratory Technician,0.06540178055754976,6.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0307,Sales,Sales Executive,0.11267991780239153,11.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0308,Research & Development,Research Director,0.11955971512013065,12.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0309,Research & Development,Healthcare Representative,0.1104578072095422,11.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0310,Research & Development,Research Scientist,0.518158066503443,51.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0311,Human Resources,Human Resources,0.9198895361030182,92.0,High Risk,Out-of-fold exploratory estimate
+EMP-0312,Research & Development,Laboratory Technician,0.7544254701680393,75.4,High Risk,Out-of-fold exploratory estimate
+EMP-0313,Research & Development,Research Scientist,0.42211710660188584,42.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0314,Research & Development,Manager,0.2573804058911335,25.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0315,Research & Development,Manager,0.5780947188993822,57.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0316,Research & Development,Laboratory Technician,0.1160993036916718,11.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0317,Research & Development,Healthcare Representative,0.4966784728680386,49.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0318,Research & Development,Research Scientist,0.3564637866190203,35.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0319,Research & Development,Research Scientist,0.6437814563153516,64.4,High Risk,Out-of-fold exploratory estimate
+EMP-0320,Sales,Sales Executive,0.8740531574974175,87.4,High Risk,Out-of-fold exploratory estimate
+EMP-0321,Sales,Sales Executive,0.5311317297463293,53.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0322,Sales,Sales Executive,0.011126874392513727,1.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0323,Research & Development,Research Scientist,0.1786774610158334,17.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0324,Research & Development,Research Scientist,0.8249393250703657,82.5,High Risk,Out-of-fold exploratory estimate
+EMP-0325,Research & Development,Research Scientist,0.01328092350941355,1.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0326,Research & Development,Manufacturing Director,0.08502005046842279,8.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0327,Research & Development,Manager,0.49504158231903894,49.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0328,Sales,Sales Executive,0.42188365430611197,42.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0329,Sales,Sales Executive,0.517827433103066,51.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0330,Research & Development,Research Director,0.019003297951207147,1.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0331,Research & Development,Laboratory Technician,0.16709590822350112,16.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0332,Sales,Sales Executive,0.3855536549998655,38.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0333,Research & Development,Research Scientist,0.25558618039842906,25.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0334,Research & Development,Healthcare Representative,0.27825713337175817,27.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0335,Research & Development,Research Scientist,0.19383014203334614,19.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0336,Sales,Sales Executive,0.605594190180116,60.6,High Risk,Out-of-fold exploratory estimate
+EMP-0337,Research & Development,Laboratory Technician,0.8259946995691417,82.6,High Risk,Out-of-fold exploratory estimate
+EMP-0338,Research & Development,Laboratory Technician,0.4733168724188688,47.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0339,Sales,Sales Executive,0.0406803846622781,4.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0340,Sales,Sales Executive,0.1267949546985122,12.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0341,Research & Development,Manufacturing Director,0.06261888167398318,6.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0342,Research & Development,Research Director,0.03565528562774706,3.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0343,Research & Development,Manufacturing Director,0.46066698140019935,46.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0344,Sales,Sales Executive,0.3297367775771077,33.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0345,Research & Development,Manufacturing Director,0.14895384492580568,14.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0346,Research & Development,Research Scientist,0.10423365957460749,10.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0347,Research & Development,Manufacturing Director,0.6663216961960516,66.6,High Risk,Out-of-fold exploratory estimate
+EMP-0348,Sales,Sales Representative,0.8422550852803901,84.2,High Risk,Out-of-fold exploratory estimate
+EMP-0349,Research & Development,Research Director,0.20086913564533604,20.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0350,Sales,Sales Executive,0.01975424779996055,2.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0351,Human Resources,Human Resources,0.46247259833062326,46.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0352,Research & Development,Laboratory Technician,0.13249810970759798,13.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0353,Sales,Manager,0.5406307037994217,54.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0354,Research & Development,Research Scientist,0.4813721686246576,48.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0355,Sales,Sales Executive,0.8282262142232822,82.8,High Risk,Out-of-fold exploratory estimate
+EMP-0356,Sales,Sales Executive,0.10493846504561942,10.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0357,Research & Development,Healthcare Representative,0.09477779202477199,9.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0358,Sales,Sales Representative,0.9951190311291958,99.5,High Risk,Out-of-fold exploratory estimate
+EMP-0359,Sales,Sales Executive,0.06560012819059398,6.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0360,Sales,Sales Executive,0.26340760783262335,26.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0361,Research & Development,Healthcare Representative,0.015961953351482566,1.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0362,Research & Development,Laboratory Technician,0.06992740051057507,7.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0363,Sales,Sales Representative,0.39435816263879636,39.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0364,Sales,Sales Representative,0.9637347185428354,96.4,High Risk,Out-of-fold exploratory estimate
+EMP-0365,Research & Development,Laboratory Technician,0.29860066537305924,29.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0366,Research & Development,Manufacturing Director,0.0413188772918227,4.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0367,Sales,Sales Executive,0.6638873594851196,66.4,High Risk,Out-of-fold exploratory estimate
+EMP-0368,Research & Development,Healthcare Representative,0.2552469931615576,25.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0369,Sales,Sales Executive,0.7566767268257552,75.7,High Risk,Out-of-fold exploratory estimate
+EMP-0370,Research & Development,Research Scientist,0.5855156691562602,58.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0371,Sales,Sales Representative,0.8209515807039113,82.1,High Risk,Out-of-fold exploratory estimate
+EMP-0372,Research & Development,Research Scientist,0.33527408676845327,33.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0373,Research & Development,Healthcare Representative,0.35502989743851465,35.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0374,Research & Development,Laboratory Technician,0.13722059470496897,13.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0375,Sales,Sales Executive,0.12838549852232028,12.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0376,Research & Development,Healthcare Representative,0.29188898244886,29.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0377,Sales,Sales Executive,0.03564236543585051,3.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0378,Research & Development,Research Scientist,0.05142137820204573,5.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0379,Sales,Sales Executive,0.8771686843572923,87.7,High Risk,Out-of-fold exploratory estimate
+EMP-0380,Research & Development,Manager,0.011401076073245937,1.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0381,Sales,Sales Executive,0.19508270360723745,19.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0382,Sales,Sales Representative,0.9197320012198911,92.0,High Risk,Out-of-fold exploratory estimate
+EMP-0383,Research & Development,Research Scientist,0.5006463564051916,50.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0384,Research & Development,Research Scientist,0.4768717198795726,47.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0385,Sales,Sales Executive,0.5222158262077907,52.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0386,Research & Development,Research Scientist,0.9680307957235665,96.8,High Risk,Out-of-fold exploratory estimate
+EMP-0387,Research & Development,Laboratory Technician,0.1910189474050381,19.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0388,Sales,Sales Executive,0.07199634827363417,7.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0389,Research & Development,Laboratory Technician,0.22589072976504726,22.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0390,Research & Development,Manufacturing Director,0.5766775409046919,57.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0391,Research & Development,Research Director,0.1406832486020612,14.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0392,Research & Development,Laboratory Technician,0.32901504366973805,32.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0393,Research & Development,Research Director,0.12627932982282672,12.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0394,Sales,Sales Executive,0.18152132197285908,18.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0395,Research & Development,Manufacturing Director,0.1684399144956096,16.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0396,Research & Development,Laboratory Technician,0.6117953445525092,61.2,High Risk,Out-of-fold exploratory estimate
+EMP-0397,Research & Development,Healthcare Representative,0.10255545751851548,10.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0398,Sales,Sales Executive,0.6537889662529949,65.4,High Risk,Out-of-fold exploratory estimate
+EMP-0399,Research & Development,Research Scientist,0.4811883299993732,48.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0400,Research & Development,Laboratory Technician,0.35975572896337765,36.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0401,Research & Development,Manager,0.11222043011768432,11.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0402,Sales,Sales Executive,0.17100483527523297,17.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0403,Sales,Sales Executive,0.7336273970989814,73.4,High Risk,Out-of-fold exploratory estimate
+EMP-0404,Sales,Sales Executive,0.1279674379705222,12.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0405,Research & Development,Laboratory Technician,0.2689949445749831,26.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0406,Research & Development,Laboratory Technician,0.4158530567724497,41.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0407,Research & Development,Manufacturing Director,0.1237676325064672,12.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0408,Research & Development,Research Scientist,0.0697264537517159,7.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0409,Research & Development,Manager,0.005629767470255563,0.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0410,Research & Development,Research Scientist,0.4494428476462961,44.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0411,Research & Development,Manufacturing Director,0.20407437057954478,20.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0412,Research & Development,Manager,0.43161825931934494,43.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0413,Research & Development,Manufacturing Director,0.015551419729183367,1.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0414,Research & Development,Healthcare Representative,0.029749326240804626,3.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0415,Sales,Sales Representative,0.9622222936988594,96.2,High Risk,Out-of-fold exploratory estimate
+EMP-0416,Sales,Sales Representative,0.2763750895758919,27.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0417,Research & Development,Laboratory Technician,0.6604539679790791,66.0,High Risk,Out-of-fold exploratory estimate
+EMP-0418,Sales,Manager,0.0015414063794036662,0.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0419,Research & Development,Research Scientist,0.15430978060551692,15.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0420,Research & Development,Laboratory Technician,0.0769217070080949,7.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0421,Research & Development,Research Director,0.03118043040302823,3.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0422,Research & Development,Research Scientist,0.6394194064987454,63.9,High Risk,Out-of-fold exploratory estimate
+EMP-0423,Human Resources,Human Resources,0.912675262983746,91.3,High Risk,Out-of-fold exploratory estimate
+EMP-0424,Sales,Sales Executive,0.11973651161201303,12.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0425,Sales,Manager,0.22353068938954407,22.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0426,Research & Development,Manager,0.4870330682170968,48.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0427,Research & Development,Laboratory Technician,0.17801396935587283,17.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0428,Sales,Sales Executive,0.2868984302374243,28.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0429,Research & Development,Manufacturing Director,0.06642299381489733,6.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0430,Research & Development,Research Director,0.12180897663487983,12.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0431,Research & Development,Laboratory Technician,0.6780395909050043,67.8,High Risk,Out-of-fold exploratory estimate
+EMP-0432,Research & Development,Laboratory Technician,0.3547345431068314,35.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0433,Research & Development,Research Scientist,0.05945491929165723,5.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0434,Sales,Sales Executive,0.17445464506802333,17.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0435,Research & Development,Manufacturing Director,0.004249562279135433,0.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0436,Research & Development,Manager,0.5718287541428723,57.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0437,Research & Development,Laboratory Technician,0.5234703700838301,52.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0438,Sales,Sales Representative,0.6635285750450457,66.4,High Risk,Out-of-fold exploratory estimate
+EMP-0439,Research & Development,Healthcare Representative,0.2379532961420319,23.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0440,Research & Development,Healthcare Representative,0.5063715032402379,50.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0441,Human Resources,Human Resources,0.9804908157175944,98.0,High Risk,Out-of-fold exploratory estimate
+EMP-0442,Research & Development,Laboratory Technician,0.352551754868389,35.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0443,Sales,Sales Executive,0.15122999276771573,15.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0444,Research & Development,Laboratory Technician,0.9001208260687789,90.0,High Risk,Out-of-fold exploratory estimate
+EMP-0445,Sales,Sales Executive,0.2025169647949094,20.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0446,Sales,Manager,0.12973579597978505,13.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0447,Sales,Sales Executive,0.04969068322432666,5.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0448,Sales,Sales Executive,0.6082436975988188,60.8,High Risk,Out-of-fold exploratory estimate
+EMP-0449,Research & Development,Manufacturing Director,0.4742487564951126,47.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0450,Research & Development,Laboratory Technician,0.21554014779407465,21.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0451,Sales,Sales Executive,0.49144888409825005,49.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0452,Research & Development,Manufacturing Director,0.47797927230861254,47.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0453,Sales,Sales Executive,0.04159458144498289,4.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0454,Human Resources,Human Resources,0.7593389401593121,75.9,High Risk,Out-of-fold exploratory estimate
+EMP-0455,Research & Development,Manufacturing Director,0.23429644990776294,23.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0456,Research & Development,Research Director,0.025622436950383583,2.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0457,Sales,Manager,0.1643358677067551,16.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0458,Sales,Sales Representative,0.9929861377879742,99.3,High Risk,Out-of-fold exploratory estimate
+EMP-0459,Sales,Sales Executive,0.17062915738663456,17.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0460,Research & Development,Healthcare Representative,0.18173173870339074,18.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0461,Sales,Sales Executive,0.6523335102516047,65.2,High Risk,Out-of-fold exploratory estimate
+EMP-0462,Sales,Sales Executive,0.1776865695444587,17.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0463,Sales,Sales Executive,0.1901828055287105,19.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0464,Research & Development,Laboratory Technician,0.9980744559043974,99.8,High Risk,Out-of-fold exploratory estimate
+EMP-0465,Research & Development,Manufacturing Director,0.16780645850376394,16.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0466,Research & Development,Healthcare Representative,0.06180616263957695,6.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0467,Sales,Manager,0.08195990562397543,8.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0468,Sales,Sales Executive,0.11685556130430289,11.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0469,Research & Development,Research Scientist,0.5927950696542649,59.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0470,Sales,Sales Executive,0.026287009677645936,2.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0471,Sales,Sales Representative,0.46539127668649377,46.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0472,Research & Development,Healthcare Representative,0.01215847822335497,1.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0473,Research & Development,Manufacturing Director,0.5614656338707419,56.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0474,Research & Development,Research Director,0.04098598733588662,4.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0475,Research & Development,Research Scientist,0.3593098856927411,35.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0476,Sales,Sales Executive,0.312185694897679,31.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0477,Research & Development,Laboratory Technician,0.6957353939278288,69.6,High Risk,Out-of-fold exploratory estimate
+EMP-0478,Human Resources,Manager,0.6712087411454186,67.1,High Risk,Out-of-fold exploratory estimate
+EMP-0479,Sales,Sales Representative,0.490271923076875,49.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0480,Research & Development,Laboratory Technician,0.5438955683005969,54.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0481,Sales,Sales Representative,0.9277709785548679,92.8,High Risk,Out-of-fold exploratory estimate
+EMP-0482,Research & Development,Research Scientist,0.24540863389381667,24.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0483,Sales,Sales Executive,0.455378089673467,45.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0484,Research & Development,Laboratory Technician,0.8566926678359459,85.7,High Risk,Out-of-fold exploratory estimate
+EMP-0485,Sales,Sales Executive,0.06512113085892286,6.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0486,Research & Development,Research Scientist,0.03986775307055372,4.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0487,Sales,Sales Executive,0.5160277316717474,51.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0488,Research & Development,Research Scientist,0.6352618724623842,63.5,High Risk,Out-of-fold exploratory estimate
+EMP-0489,Research & Development,Healthcare Representative,0.030405331211944067,3.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0490,Research & Development,Research Director,0.22051117877256057,22.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0491,Research & Development,Research Scientist,0.5233125080409402,52.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0492,Research & Development,Laboratory Technician,0.6561473949278058,65.6,High Risk,Out-of-fold exploratory estimate
+EMP-0493,Research & Development,Manager,0.04358137150607271,4.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0494,Human Resources,Human Resources,0.5577133743762032,55.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0495,Sales,Sales Representative,0.7074035878311785,70.7,High Risk,Out-of-fold exploratory estimate
+EMP-0496,Sales,Sales Representative,0.26516872420052773,26.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0497,Sales,Sales Representative,0.8819277579171139,88.2,High Risk,Out-of-fold exploratory estimate
+EMP-0498,Research & Development,Manager,0.06524824919176969,6.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0499,Research & Development,Research Scientist,0.11898993616191622,11.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0500,Sales,Sales Executive,0.20033986859256392,20.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0501,Research & Development,Research Scientist,0.37083519625140815,37.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0502,Research & Development,Research Scientist,0.35555901051270355,35.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0503,Sales,Sales Executive,0.5109731097822273,51.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0504,Research & Development,Research Scientist,0.040839279680393636,4.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0505,Sales,Sales Executive,0.4827967782041755,48.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0506,Research & Development,Laboratory Technician,0.4485651615269718,44.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0507,Research & Development,Manufacturing Director,0.03796973515219463,3.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0508,Sales,Sales Executive,0.2511427566035082,25.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0509,Research & Development,Research Scientist,0.46750378647258917,46.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0510,Research & Development,Healthcare Representative,0.02590584113371997,2.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0511,Human Resources,Human Resources,0.38445988262648234,38.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0512,Research & Development,Manufacturing Director,0.4212666525284517,42.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0513,Research & Development,Research Scientist,0.4715557030242822,47.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0514,Research & Development,Research Scientist,0.5284915076724791,52.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0515,Research & Development,Research Scientist,0.94576526329048,94.6,High Risk,Out-of-fold exploratory estimate
+EMP-0516,Research & Development,Laboratory Technician,0.07792876195945105,7.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0517,Research & Development,Research Scientist,0.19034084048677863,19.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0518,Sales,Sales Executive,0.047790346346206235,4.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0519,Sales,Sales Executive,0.0648108326282723,6.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0520,Research & Development,Research Scientist,0.03320526056442194,3.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0521,Sales,Sales Executive,0.18465895895539808,18.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0522,Sales,Sales Executive,0.0688223390419918,6.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0523,Research & Development,Research Scientist,0.1687304991518562,16.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0524,Research & Development,Laboratory Technician,0.5943925058137104,59.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0525,Research & Development,Healthcare Representative,0.17948319676738997,17.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0526,Sales,Sales Executive,0.8519767922506135,85.2,High Risk,Out-of-fold exploratory estimate
+EMP-0527,Research & Development,Healthcare Representative,0.392287579086668,39.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0528,Sales,Sales Executive,0.10167650373910814,10.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0529,Sales,Sales Executive,0.8964024913296743,89.6,High Risk,Out-of-fold exploratory estimate
+EMP-0530,Research & Development,Healthcare Representative,0.011792696238702782,1.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0531,Research & Development,Manufacturing Director,0.015614554125528972,1.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0532,Research & Development,Research Director,0.012156312087190762,1.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0533,Sales,Sales Executive,0.11653931992804968,11.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0534,Sales,Sales Executive,0.4252543822948633,42.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0535,Research & Development,Research Director,0.0034736468728792554,0.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0536,Human Resources,Manager,0.5119522883425244,51.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0537,Sales,Sales Executive,0.8702386922111807,87.0,High Risk,Out-of-fold exploratory estimate
+EMP-0538,Research & Development,Manufacturing Director,0.0813320980255204,8.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0539,Human Resources,Manager,0.06426178337636856,6.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0540,Sales,Sales Representative,0.5743550790079187,57.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0541,Research & Development,Research Scientist,0.8512940058560236,85.1,High Risk,Out-of-fold exploratory estimate
+EMP-0542,Research & Development,Research Director,0.061212211601274574,6.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0543,Research & Development,Manufacturing Director,0.32048212477840765,32.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0544,Research & Development,Laboratory Technician,0.6618030459828055,66.2,High Risk,Out-of-fold exploratory estimate
+EMP-0545,Sales,Sales Executive,0.7927398593647663,79.3,High Risk,Out-of-fold exploratory estimate
+EMP-0546,Sales,Sales Executive,0.4159453201173839,41.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0547,Sales,Sales Representative,0.6714279500464599,67.1,High Risk,Out-of-fold exploratory estimate
+EMP-0548,Research & Development,Research Scientist,0.5845927887739153,58.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0549,Sales,Sales Executive,0.187680138247767,18.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0550,Research & Development,Healthcare Representative,0.34506985106099874,34.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0551,Research & Development,Laboratory Technician,0.3743919176175177,37.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0552,Human Resources,Human Resources,0.32072109228068957,32.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0553,Research & Development,Healthcare Representative,0.07537616319025395,7.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0554,Research & Development,Research Scientist,0.41098970331708834,41.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0555,Research & Development,Healthcare Representative,0.40510910915318427,40.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0556,Sales,Sales Representative,0.3033646379642135,30.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0557,Research & Development,Laboratory Technician,0.04024229243982366,4.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0558,Research & Development,Healthcare Representative,0.00807571243167704,0.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0559,Research & Development,Laboratory Technician,0.5730585041289467,57.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0560,Research & Development,Research Scientist,0.8279427278970539,82.8,High Risk,Out-of-fold exploratory estimate
+EMP-0561,Research & Development,Manufacturing Director,0.16133802387652066,16.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0562,Sales,Manager,0.24909643694890296,24.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0563,Research & Development,Research Scientist,0.4155238469601129,41.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0564,Sales,Sales Executive,0.18663755854478586,18.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0565,Sales,Sales Representative,0.9690088632546439,96.9,High Risk,Out-of-fold exploratory estimate
+EMP-0566,Research & Development,Research Scientist,0.33911131273020156,33.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0567,Sales,Sales Executive,0.8089332981115039,80.9,High Risk,Out-of-fold exploratory estimate
+EMP-0568,Sales,Sales Executive,0.051022512095167415,5.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0569,Research & Development,Manager,0.033693454934095014,3.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0570,Sales,Sales Executive,0.22140901767317522,22.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0571,Research & Development,Research Scientist,0.019597434011595832,2.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0572,Research & Development,Laboratory Technician,0.772839556493837,77.3,High Risk,Out-of-fold exploratory estimate
+EMP-0573,Research & Development,Healthcare Representative,0.2559991377246065,25.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0574,Sales,Sales Executive,0.8787574974414226,87.9,High Risk,Out-of-fold exploratory estimate
+EMP-0575,Research & Development,Research Scientist,0.06963685025877818,7.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0576,Research & Development,Manufacturing Director,0.6232153039215557,62.3,High Risk,Out-of-fold exploratory estimate
+EMP-0577,Sales,Sales Executive,0.2010828047781919,20.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0578,Research & Development,Research Scientist,0.26983553159168566,27.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0579,Research & Development,Manufacturing Director,0.8896582110064569,89.0,High Risk,Out-of-fold exploratory estimate
+EMP-0580,Research & Development,Research Scientist,0.28703109036936175,28.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0581,Sales,Sales Representative,0.34694719895116716,34.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0582,Research & Development,Laboratory Technician,0.17850866356942457,17.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0583,Research & Development,Healthcare Representative,0.023583334602199742,2.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0584,Sales,Sales Executive,0.46013061948038586,46.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0585,Research & Development,Manager,0.20997687245518246,21.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0586,Research & Development,Laboratory Technician,0.675230260177953,67.5,High Risk,Out-of-fold exploratory estimate
+EMP-0587,Research & Development,Laboratory Technician,0.400152310447572,40.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0588,Research & Development,Laboratory Technician,0.13610908045513231,13.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0589,Research & Development,Research Director,0.007891510002520193,0.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0590,Research & Development,Laboratory Technician,0.9287686558650814,92.9,High Risk,Out-of-fold exploratory estimate
+EMP-0591,Research & Development,Research Director,0.0249995812489697,2.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0592,Sales,Sales Executive,0.803593083196996,80.4,High Risk,Out-of-fold exploratory estimate
+EMP-0593,Research & Development,Manager,0.2395921083812787,24.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0594,Research & Development,Manufacturing Director,0.05623739653573092,5.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0595,Research & Development,Research Scientist,0.02119985948379563,2.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0596,Research & Development,Research Director,0.5312488455840552,53.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0597,Research & Development,Research Scientist,0.055654875449630735,5.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0598,Research & Development,Manufacturing Director,0.2207383412709277,22.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0599,Research & Development,Research Scientist,0.28476205165272006,28.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0600,Human Resources,Human Resources,0.6193032574828751,61.9,High Risk,Out-of-fold exploratory estimate
+EMP-0601,Research & Development,Manufacturing Director,0.0471413198737522,4.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0602,Research & Development,Laboratory Technician,0.8770177801340779,87.7,High Risk,Out-of-fold exploratory estimate
+EMP-0603,Research & Development,Manufacturing Director,0.40585745034582826,40.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0604,Research & Development,Research Scientist,0.3840193827755534,38.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0605,Research & Development,Manufacturing Director,0.2957840537331781,29.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0606,Research & Development,Healthcare Representative,0.635262256146942,63.5,High Risk,Out-of-fold exploratory estimate
+EMP-0607,Research & Development,Research Scientist,0.30320094218030613,30.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0608,Sales,Sales Executive,0.03343156814699884,3.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0609,Sales,Sales Executive,0.2726920714062581,27.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0610,Research & Development,Research Director,0.05956388753537916,6.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0611,Research & Development,Research Director,0.06712882111478857,6.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0612,Research & Development,Manufacturing Director,0.08171623844083603,8.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0613,Sales,Sales Executive,0.8895005390708133,89.0,High Risk,Out-of-fold exploratory estimate
+EMP-0614,Human Resources,Human Resources,0.14722956406131713,14.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0615,Research & Development,Research Scientist,0.3332629205490607,33.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0616,Research & Development,Research Scientist,0.029776594261591176,3.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0617,Sales,Manager,0.0821099719803582,8.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0618,Research & Development,Healthcare Representative,0.2635730553961933,26.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0619,Research & Development,Research Scientist,0.7544166243398157,75.4,High Risk,Out-of-fold exploratory estimate
+EMP-0620,Sales,Sales Executive,0.04519043699602204,4.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0621,Research & Development,Research Scientist,0.5583208958993007,55.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0622,Sales,Sales Executive,0.26090592127305545,26.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0623,Sales,Sales Executive,0.18868131400201152,18.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0624,Research & Development,Research Scientist,0.38939084577659944,38.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0625,Sales,Sales Executive,0.5406042440465271,54.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0626,Sales,Sales Executive,0.431514299856684,43.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0627,Research & Development,Research Scientist,0.0882985880637458,8.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0628,Research & Development,Manufacturing Director,0.04995674072067347,5.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0629,Sales,Sales Executive,0.2153646554382805,21.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0630,Human Resources,Human Resources,0.10166126520980598,10.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0631,Research & Development,Manufacturing Director,0.28637413310906357,28.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0632,Research & Development,Laboratory Technician,0.5747916886421881,57.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0633,Research & Development,Research Scientist,0.6655172294339058,66.6,High Risk,Out-of-fold exploratory estimate
+EMP-0634,Human Resources,Human Resources,0.2890931648017102,28.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0635,Sales,Sales Executive,0.632764349664429,63.3,High Risk,Out-of-fold exploratory estimate
+EMP-0636,Research & Development,Manufacturing Director,0.2011322536541133,20.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0637,Research & Development,Research Scientist,0.7398299981411821,74.0,High Risk,Out-of-fold exploratory estimate
+EMP-0638,Research & Development,Laboratory Technician,0.02822255898974834,2.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0639,Sales,Sales Executive,0.7313879456250401,73.1,High Risk,Out-of-fold exploratory estimate
+EMP-0640,Research & Development,Research Scientist,0.17382216002892426,17.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0641,Research & Development,Laboratory Technician,0.12428795453821434,12.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0642,Sales,Sales Executive,0.5851406433588034,58.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0643,Sales,Sales Representative,0.5712651234577354,57.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0644,Research & Development,Laboratory Technician,0.34882287416133195,34.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0645,Research & Development,Research Scientist,0.1613737508983279,16.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0646,Sales,Sales Representative,0.6742196995541441,67.4,High Risk,Out-of-fold exploratory estimate
+EMP-0647,Sales,Sales Executive,0.13002353860722912,13.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0648,Research & Development,Manufacturing Director,0.6761655399749051,67.6,High Risk,Out-of-fold exploratory estimate
+EMP-0649,Sales,Sales Representative,0.5670483711138163,56.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0650,Research & Development,Research Director,0.027004303609951073,2.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0651,Research & Development,Healthcare Representative,0.09828549484545693,9.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0652,Sales,Sales Executive,0.3233694428747836,32.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0653,Sales,Sales Executive,0.7877511598121585,78.8,High Risk,Out-of-fold exploratory estimate
+EMP-0654,Research & Development,Manager,0.28370801986209027,28.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0655,Human Resources,Human Resources,0.07028658058983414,7.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0656,Human Resources,Human Resources,0.39530082584808773,39.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0657,Research & Development,Laboratory Technician,0.989667734380016,99.0,High Risk,Out-of-fold exploratory estimate
+EMP-0658,Research & Development,Laboratory Technician,0.15897914621546272,15.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0659,Research & Development,Research Scientist,0.8770112096851819,87.7,High Risk,Out-of-fold exploratory estimate
+EMP-0660,Sales,Sales Executive,0.5205109951467579,52.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0661,Research & Development,Laboratory Technician,0.7194827523273276,71.9,High Risk,Out-of-fold exploratory estimate
+EMP-0662,Research & Development,Manufacturing Director,0.43085165169754974,43.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0663,Sales,Sales Representative,0.4288568380689333,42.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0664,Research & Development,Research Scientist,0.31140676529767425,31.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0665,Research & Development,Healthcare Representative,0.23524479478727478,23.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0666,Sales,Sales Representative,0.8547492848571753,85.5,High Risk,Out-of-fold exploratory estimate
+EMP-0667,Research & Development,Manufacturing Director,0.20581516448419634,20.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0668,Research & Development,Laboratory Technician,0.6776401973601895,67.8,High Risk,Out-of-fold exploratory estimate
+EMP-0669,Research & Development,Research Scientist,0.0772038801161149,7.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0670,Research & Development,Laboratory Technician,0.8785946029937431,87.9,High Risk,Out-of-fold exploratory estimate
+EMP-0671,Research & Development,Research Scientist,0.37547972909152527,37.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0672,Research & Development,Laboratory Technician,0.5261817053484152,52.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0673,Sales,Sales Executive,0.33037308251581493,33.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0674,Research & Development,Research Scientist,0.8316680893796113,83.2,High Risk,Out-of-fold exploratory estimate
+EMP-0675,Research & Development,Healthcare Representative,0.3581112985968938,35.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0676,Sales,Sales Representative,0.7033416037332876,70.3,High Risk,Out-of-fold exploratory estimate
+EMP-0677,Research & Development,Healthcare Representative,0.06752232667735328,6.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0678,Research & Development,Laboratory Technician,0.6927125258787129,69.3,High Risk,Out-of-fold exploratory estimate
+EMP-0679,Research & Development,Research Scientist,0.15036904548422514,15.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0680,Sales,Sales Executive,0.04463422187027887,4.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0681,Research & Development,Research Scientist,0.15060994699304905,15.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0682,Research & Development,Research Director,0.022183305407555483,2.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0683,Research & Development,Laboratory Technician,0.2013020589874601,20.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0684,Sales,Sales Representative,0.9724334209846212,97.2,High Risk,Out-of-fold exploratory estimate
+EMP-0685,Sales,Sales Executive,0.7058645572622446,70.6,High Risk,Out-of-fold exploratory estimate
+EMP-0686,Sales,Sales Executive,0.3699969316534892,37.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0687,Research & Development,Laboratory Technician,0.35030484630830916,35.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0688,Research & Development,Laboratory Technician,0.1479200324281295,14.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0689,Sales,Sales Representative,0.9710951395855121,97.1,High Risk,Out-of-fold exploratory estimate
+EMP-0690,Research & Development,Laboratory Technician,0.9882110145546129,98.8,High Risk,Out-of-fold exploratory estimate
+EMP-0691,Research & Development,Healthcare Representative,0.3871767124004216,38.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0692,Research & Development,Research Scientist,0.7699416758559076,77.0,High Risk,Out-of-fold exploratory estimate
+EMP-0693,Research & Development,Manufacturing Director,0.26189639663810593,26.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0694,Sales,Sales Executive,0.41190028282937147,41.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0695,Research & Development,Healthcare Representative,0.19320529528340222,19.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0696,Sales,Sales Executive,0.8115503912402295,81.2,High Risk,Out-of-fold exploratory estimate
+EMP-0697,Research & Development,Laboratory Technician,0.02797515036056637,2.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0698,Sales,Sales Representative,0.7648713811998236,76.5,High Risk,Out-of-fold exploratory estimate
+EMP-0699,Sales,Sales Executive,0.20859417366396169,20.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0700,Research & Development,Manager,0.010806800177306612,1.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0701,Research & Development,Research Scientist,0.41661703763576324,41.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0702,Sales,Manager,0.04849080114665767,4.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0703,Sales,Sales Executive,0.33581214177902263,33.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0704,Sales,Sales Executive,0.7005058166451493,70.1,High Risk,Out-of-fold exploratory estimate
+EMP-0705,Sales,Sales Executive,0.009311598516620976,0.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0706,Sales,Sales Executive,0.03351666537556542,3.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0707,Sales,Sales Executive,0.3293337720356954,32.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0708,Research & Development,Manufacturing Director,0.10520356120526035,10.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0709,Sales,Sales Executive,0.05574876240316248,5.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0710,Research & Development,Research Scientist,0.7347942182298635,73.5,High Risk,Out-of-fold exploratory estimate
+EMP-0711,Sales,Manager,0.19132469056905407,19.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0712,Research & Development,Research Scientist,0.8726244553036403,87.3,High Risk,Out-of-fold exploratory estimate
+EMP-0713,Research & Development,Research Scientist,0.19976086720581215,20.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0714,Research & Development,Laboratory Technician,0.017997405669051534,1.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0715,Research & Development,Research Director,0.004383837400654585,0.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0716,Research & Development,Healthcare Representative,0.31952335687089706,32.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0717,Research & Development,Research Director,0.00482824796915904,0.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0718,Research & Development,Laboratory Technician,0.8733850038675127,87.3,High Risk,Out-of-fold exploratory estimate
+EMP-0719,Research & Development,Laboratory Technician,0.1519975198426076,15.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0720,Sales,Sales Executive,0.3033551142619568,30.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0721,Research & Development,Research Scientist,0.8830679134358803,88.3,High Risk,Out-of-fold exploratory estimate
+EMP-0722,Research & Development,Manufacturing Director,0.03231866418020605,3.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0723,Research & Development,Research Scientist,0.30579329107897385,30.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0724,Research & Development,Manufacturing Director,0.022995900412529063,2.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0725,Research & Development,Manufacturing Director,0.05122433103345577,5.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0726,Research & Development,Laboratory Technician,0.74246375917207,74.2,High Risk,Out-of-fold exploratory estimate
+EMP-0727,Research & Development,Manufacturing Director,0.26995844265890784,27.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0728,Research & Development,Research Scientist,0.2748106601492724,27.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0729,Research & Development,Manufacturing Director,0.09020897606991377,9.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0730,Research & Development,Healthcare Representative,0.5114633908944123,51.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0731,Research & Development,Research Director,0.026345931663225814,2.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0732,Research & Development,Research Scientist,0.9595496116440179,96.0,High Risk,Out-of-fold exploratory estimate
+EMP-0733,Research & Development,Laboratory Technician,0.7326078989005068,73.3,High Risk,Out-of-fold exploratory estimate
+EMP-0734,Research & Development,Manufacturing Director,0.024719025648850864,2.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0735,Research & Development,Laboratory Technician,0.8467347816235197,84.7,High Risk,Out-of-fold exploratory estimate
+EMP-0736,Research & Development,Healthcare Representative,0.177680871740083,17.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0737,Research & Development,Healthcare Representative,0.08633728582648409,8.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0738,Research & Development,Manufacturing Director,0.07954023415281114,8.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0739,Research & Development,Manufacturing Director,0.07502658950814639,7.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0740,Research & Development,Manufacturing Director,0.10596487278239004,10.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0741,Research & Development,Laboratory Technician,0.24674972516237756,24.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0742,Sales,Manager,0.06874406809600501,6.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0743,Research & Development,Laboratory Technician,0.3638590156873575,36.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0744,Research & Development,Manufacturing Director,0.13201874594601373,13.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0745,Research & Development,Healthcare Representative,0.6386809478887412,63.9,High Risk,Out-of-fold exploratory estimate
+EMP-0746,Research & Development,Healthcare Representative,0.4500689294525404,45.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0747,Research & Development,Research Director,0.0026239665892509915,0.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0748,Sales,Sales Executive,0.7711061584736102,77.1,High Risk,Out-of-fold exploratory estimate
+EMP-0749,Sales,Sales Executive,0.6546257026257472,65.5,High Risk,Out-of-fold exploratory estimate
+EMP-0750,Sales,Manager,0.08461691897529922,8.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0751,Sales,Sales Executive,0.08268395421205108,8.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0752,Sales,Sales Executive,0.0073889876566396685,0.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0753,Research & Development,Laboratory Technician,0.3710052567256463,37.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0754,Research & Development,Manufacturing Director,0.849601471314961,85.0,High Risk,Out-of-fold exploratory estimate
+EMP-0755,Sales,Sales Representative,0.24798967396609561,24.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0756,Sales,Manager,0.01037317175303111,1.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0757,Research & Development,Laboratory Technician,0.5881893772100398,58.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0758,Sales,Sales Executive,0.10070186315823351,10.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0759,Sales,Manager,0.60245188254568,60.2,High Risk,Out-of-fold exploratory estimate
+EMP-0760,Human Resources,Human Resources,0.6831918752482179,68.3,High Risk,Out-of-fold exploratory estimate
+EMP-0761,Sales,Sales Executive,0.5462130840873486,54.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0762,Research & Development,Laboratory Technician,0.5711003870920488,57.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0763,Research & Development,Research Scientist,0.9226607324894746,92.3,High Risk,Out-of-fold exploratory estimate
+EMP-0764,Sales,Sales Representative,0.7072993425019105,70.7,High Risk,Out-of-fold exploratory estimate
+EMP-0765,Sales,Sales Representative,0.3012136660175075,30.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0766,Research & Development,Research Scientist,0.1851532351262966,18.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0767,Research & Development,Research Director,0.12224281077735341,12.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0768,Research & Development,Healthcare Representative,0.15915564409019178,15.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0769,Sales,Sales Executive,0.6443667636595007,64.4,High Risk,Out-of-fold exploratory estimate
+EMP-0770,Research & Development,Research Scientist,0.10869360594518201,10.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0771,Research & Development,Research Director,0.004188688087160681,0.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0772,Sales,Sales Executive,0.4236926557192035,42.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0773,Research & Development,Research Scientist,0.0909400966186196,9.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0774,Research & Development,Manufacturing Director,0.5028921200889539,50.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0775,Research & Development,Manager,0.05680762348626659,5.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0776,Sales,Sales Executive,0.17658173609847475,17.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0777,Sales,Sales Representative,0.8602142872868854,86.0,High Risk,Out-of-fold exploratory estimate
+EMP-0778,Research & Development,Laboratory Technician,0.7812363783453078,78.1,High Risk,Out-of-fold exploratory estimate
+EMP-0779,Research & Development,Research Scientist,0.3082175697795116,30.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0780,Research & Development,Research Scientist,0.4015260797372699,40.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0781,Research & Development,Healthcare Representative,0.3038983051833214,30.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0782,Research & Development,Laboratory Technician,0.6735436881669218,67.4,High Risk,Out-of-fold exploratory estimate
+EMP-0783,Research & Development,Manufacturing Director,0.319037716580522,31.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0784,Research & Development,Research Scientist,0.04447615262811143,4.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0785,Research & Development,Healthcare Representative,0.039496352986843654,3.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0786,Research & Development,Healthcare Representative,0.4651959213093246,46.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0787,Research & Development,Laboratory Technician,0.16360715831560235,16.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0788,Research & Development,Manufacturing Director,0.02519638968653786,2.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0789,Research & Development,Research Scientist,0.05608366380049466,5.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0790,Human Resources,Human Resources,0.7121534387092275,71.2,High Risk,Out-of-fold exploratory estimate
+EMP-0791,Research & Development,Healthcare Representative,0.025612699119565544,2.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0792,Sales,Sales Executive,0.8024376376558859,80.2,High Risk,Out-of-fold exploratory estimate
+EMP-0793,Research & Development,Research Scientist,0.6266883205335074,62.7,High Risk,Out-of-fold exploratory estimate
+EMP-0794,Research & Development,Laboratory Technician,0.17660434471124872,17.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0795,Research & Development,Healthcare Representative,0.25777895768790465,25.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0796,Sales,Sales Executive,0.17347086567965517,17.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0797,Research & Development,Laboratory Technician,0.6952962878628511,69.5,High Risk,Out-of-fold exploratory estimate
+EMP-0798,Research & Development,Laboratory Technician,0.8717432726665896,87.2,High Risk,Out-of-fold exploratory estimate
+EMP-0799,Research & Development,Research Scientist,0.9822066705693617,98.2,High Risk,Out-of-fold exploratory estimate
+EMP-0800,Research & Development,Manager,0.13027471381561231,13.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0801,Research & Development,Laboratory Technician,0.9017288329159062,90.2,High Risk,Out-of-fold exploratory estimate
+EMP-0802,Sales,Sales Executive,0.6423227388513875,64.2,High Risk,Out-of-fold exploratory estimate
+EMP-0803,Sales,Sales Executive,0.1534114717905395,15.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0804,Research & Development,Research Scientist,0.02829841078257578,2.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0805,Research & Development,Manager,0.0073403487928210215,0.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0806,Sales,Sales Executive,0.029686762984865056,3.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0807,Research & Development,Healthcare Representative,0.3639586998654369,36.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0808,Sales,Sales Executive,0.27488636402686245,27.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0809,Research & Development,Research Scientist,0.0887096999124502,8.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0810,Research & Development,Manufacturing Director,0.006115439958352018,0.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0811,Sales,Manager,0.15288952801215352,15.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0812,Sales,Sales Executive,0.6668206664748473,66.7,High Risk,Out-of-fold exploratory estimate
+EMP-0813,Research & Development,Manufacturing Director,0.3806638061002462,38.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0814,Research & Development,Healthcare Representative,0.12103999853715508,12.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0815,Research & Development,Research Director,0.15666794946889626,15.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0816,Research & Development,Research Scientist,0.5309548390697963,53.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0817,Research & Development,Laboratory Technician,0.4750500330585205,47.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0818,Research & Development,Manufacturing Director,0.12145543242248627,12.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0819,Sales,Sales Representative,0.42632881139686446,42.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0820,Research & Development,Research Scientist,0.4335730520531519,43.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0821,Sales,Sales Executive,0.13184216729932824,13.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0822,Sales,Sales Executive,0.2690348076179359,26.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0823,Research & Development,Manufacturing Director,0.26312933510601666,26.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0824,Research & Development,Research Scientist,0.07475016752726789,7.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0825,Research & Development,Laboratory Technician,0.8156781590754114,81.6,High Risk,Out-of-fold exploratory estimate
+EMP-0826,Research & Development,Manufacturing Director,0.5811693932146116,58.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0827,Human Resources,Human Resources,0.14384189169046924,14.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0828,Research & Development,Research Scientist,0.5738719585570314,57.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0829,Research & Development,Laboratory Technician,0.5857791342479987,58.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0830,Sales,Sales Executive,0.886603111961154,88.7,High Risk,Out-of-fold exploratory estimate
+EMP-0831,Research & Development,Laboratory Technician,0.8020682745996223,80.2,High Risk,Out-of-fold exploratory estimate
+EMP-0832,Research & Development,Laboratory Technician,0.4806570584034418,48.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0833,Research & Development,Healthcare Representative,0.10919236722474823,10.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0834,Research & Development,Research Scientist,0.18293663630531642,18.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0835,Sales,Sales Executive,0.11838287312051839,11.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0836,Human Resources,Human Resources,0.5691151238587701,56.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0837,Sales,Sales Executive,0.32426017292328835,32.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0838,Research & Development,Research Director,0.20005642579440888,20.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0839,Sales,Sales Executive,0.9580590069090233,95.8,High Risk,Out-of-fold exploratory estimate
+EMP-0840,Sales,Sales Executive,0.5850791639213683,58.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0841,Research & Development,Laboratory Technician,0.4705224166085068,47.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0842,Research & Development,Laboratory Technician,0.761709319489145,76.2,High Risk,Out-of-fold exploratory estimate
+EMP-0843,Research & Development,Laboratory Technician,0.779373784160938,77.9,High Risk,Out-of-fold exploratory estimate
+EMP-0844,Research & Development,Laboratory Technician,0.05749359202021173,5.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0845,Sales,Sales Executive,0.37416763688437504,37.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0846,Research & Development,Research Scientist,0.8631234050910012,86.3,High Risk,Out-of-fold exploratory estimate
+EMP-0847,Research & Development,Manufacturing Director,0.050099024046078855,5.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0848,Research & Development,Healthcare Representative,0.23937217804331598,23.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0849,Research & Development,Laboratory Technician,0.3545373720467486,35.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0850,Sales,Sales Executive,0.8989215200138739,89.9,High Risk,Out-of-fold exploratory estimate
+EMP-0851,Sales,Sales Representative,0.2211229034721061,22.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0852,Research & Development,Manager,0.03362020553170498,3.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0853,Research & Development,Laboratory Technician,0.04605208088602674,4.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0854,Research & Development,Research Scientist,0.6216783878656316,62.2,High Risk,Out-of-fold exploratory estimate
+EMP-0855,Research & Development,Research Scientist,0.5218033382854269,52.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0856,Research & Development,Manufacturing Director,0.07618298659569585,7.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0857,Research & Development,Laboratory Technician,0.886885901452662,88.7,High Risk,Out-of-fold exploratory estimate
+EMP-0858,Research & Development,Research Scientist,0.25010374576120514,25.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0859,Research & Development,Manager,0.002747926411715245,0.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0860,Research & Development,Research Scientist,0.6484099663405304,64.8,High Risk,Out-of-fold exploratory estimate
+EMP-0861,Research & Development,Research Scientist,0.819198444415109,81.9,High Risk,Out-of-fold exploratory estimate
+EMP-0862,Sales,Manager,0.5681679286184937,56.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0863,Research & Development,Research Scientist,0.14681460581731456,14.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0864,Human Resources,Human Resources,0.1652587378945674,16.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0865,Research & Development,Research Scientist,0.699200060558409,69.9,High Risk,Out-of-fold exploratory estimate
+EMP-0866,Sales,Sales Executive,0.3432696493058945,34.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0867,Sales,Sales Executive,0.5793055359702948,57.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0868,Research & Development,Manager,0.002777341665419913,0.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0869,Research & Development,Laboratory Technician,0.6041345856612647,60.4,High Risk,Out-of-fold exploratory estimate
+EMP-0870,Research & Development,Research Director,0.030566791789869884,3.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0871,Sales,Sales Executive,0.1954237305401595,19.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0872,Research & Development,Laboratory Technician,0.5609962119209767,56.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0873,Sales,Sales Executive,0.38722072834737004,38.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0874,Research & Development,Laboratory Technician,0.06003345871149737,6.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0875,Research & Development,Laboratory Technician,0.12426789435551996,12.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0876,Research & Development,Research Scientist,0.14297443131577786,14.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0877,Sales,Sales Representative,0.5657799166849999,56.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0878,Research & Development,Manufacturing Director,0.025908729716042054,2.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0879,Human Resources,Human Resources,0.052336226813539805,5.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0880,Sales,Sales Executive,0.05354467912647768,5.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0881,Research & Development,Laboratory Technician,0.5745506048049116,57.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0882,Research & Development,Research Scientist,0.1983462207738684,19.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0883,Research & Development,Manufacturing Director,0.8057684078710916,80.6,High Risk,Out-of-fold exploratory estimate
+EMP-0884,Research & Development,Research Scientist,0.10431921233314743,10.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0885,Sales,Sales Executive,0.7339028847387742,73.4,High Risk,Out-of-fold exploratory estimate
+EMP-0886,Sales,Sales Executive,0.21979458202943616,22.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0887,Research & Development,Research Scientist,0.3646181290344509,36.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0888,Research & Development,Research Director,0.3759152604564521,37.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0889,Sales,Sales Executive,0.0885692751120591,8.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0890,Research & Development,Research Scientist,0.7821638801821245,78.2,High Risk,Out-of-fold exploratory estimate
+EMP-0891,Research & Development,Manufacturing Director,0.019018189692454564,1.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0892,Research & Development,Research Scientist,0.049230976364139,4.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0893,Research & Development,Research Scientist,0.8552570475855178,85.5,High Risk,Out-of-fold exploratory estimate
+EMP-0894,Research & Development,Research Scientist,0.02995149563261848,3.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0895,Research & Development,Research Director,0.0008084090199249642,0.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0896,Research & Development,Healthcare Representative,0.42725885597377333,42.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0897,Research & Development,Healthcare Representative,0.1489576893147288,14.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0898,Sales,Sales Executive,0.19629283067516656,19.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0899,Research & Development,Research Director,0.003281380552072749,0.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0900,Research & Development,Manager,0.013252864137973618,1.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0901,Research & Development,Research Scientist,0.2074652780112664,20.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0902,Research & Development,Laboratory Technician,0.7157287458068385,71.6,High Risk,Out-of-fold exploratory estimate
+EMP-0903,Research & Development,Research Scientist,0.0550536512660655,5.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0904,Research & Development,Healthcare Representative,0.2132510588741804,21.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0905,Research & Development,Research Director,0.009810001037782692,1.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0906,Research & Development,Research Director,0.005833012145050723,0.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0907,Research & Development,Research Scientist,0.22198726290869972,22.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0908,Sales,Manager,0.12253429141250854,12.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0909,Sales,Sales Executive,0.03294505960211891,3.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0910,Research & Development,Research Scientist,0.9329094936959995,93.3,High Risk,Out-of-fold exploratory estimate
+EMP-0911,Research & Development,Research Scientist,0.092251714657568,9.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0912,Sales,Sales Representative,0.9795078028163877,98.0,High Risk,Out-of-fold exploratory estimate
+EMP-0913,Research & Development,Research Scientist,0.6027730281980085,60.3,High Risk,Out-of-fold exploratory estimate
+EMP-0914,Sales,Manager,0.498562691927931,49.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-0915,Research & Development,Healthcare Representative,0.5965192358144714,59.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0916,Research & Development,Laboratory Technician,0.9666433977352317,96.7,High Risk,Out-of-fold exploratory estimate
+EMP-0917,Sales,Manager,0.040583000589436515,4.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0918,Sales,Sales Executive,0.7541026533606218,75.4,High Risk,Out-of-fold exploratory estimate
+EMP-0919,Sales,Manager,0.5946895369196749,59.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0920,Research & Development,Manufacturing Director,0.06455351850857924,6.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0921,Research & Development,Laboratory Technician,0.3753454482174623,37.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-0922,Research & Development,Laboratory Technician,0.8229700403857979,82.3,High Risk,Out-of-fold exploratory estimate
+EMP-0923,Research & Development,Manager,0.02169271644167801,2.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0924,Human Resources,Human Resources,0.08725327309200778,8.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0925,Research & Development,Research Scientist,0.2851197939296289,28.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0926,Research & Development,Research Scientist,0.5407447966271962,54.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0927,Sales,Sales Executive,0.22928123236777395,22.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0928,Research & Development,Manufacturing Director,0.5175825740768092,51.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0929,Research & Development,Healthcare Representative,0.01802532220448257,1.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0930,Research & Development,Laboratory Technician,0.861292525112501,86.1,High Risk,Out-of-fold exploratory estimate
+EMP-0931,Research & Development,Laboratory Technician,0.6861915952150134,68.6,High Risk,Out-of-fold exploratory estimate
+EMP-0932,Research & Development,Manufacturing Director,0.08044298373073122,8.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0933,Research & Development,Laboratory Technician,0.7840110921993712,78.4,High Risk,Out-of-fold exploratory estimate
+EMP-0934,Research & Development,Research Scientist,0.7228368125636355,72.3,High Risk,Out-of-fold exploratory estimate
+EMP-0935,Research & Development,Research Scientist,0.1382848859159589,13.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0936,Sales,Sales Executive,0.009020342526483071,0.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0937,Research & Development,Manager,0.2069666086980879,20.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0938,Research & Development,Manager,0.6731170747485336,67.3,High Risk,Out-of-fold exploratory estimate
+EMP-0939,Research & Development,Research Scientist,0.09758716185896898,9.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0940,Research & Development,Laboratory Technician,0.07470013451500762,7.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0941,Research & Development,Research Scientist,0.5204055017869309,52.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0942,Research & Development,Laboratory Technician,0.7004388538583877,70.0,High Risk,Out-of-fold exploratory estimate
+EMP-0943,Research & Development,Healthcare Representative,0.055773092783260696,5.6,Low Risk,Out-of-fold exploratory estimate
+EMP-0944,Human Resources,Human Resources,0.3015072055469781,30.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0945,Research & Development,Laboratory Technician,0.04815649295172557,4.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0946,Research & Development,Research Director,0.11666373196866367,11.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0947,Sales,Sales Executive,0.9098933666883063,91.0,High Risk,Out-of-fold exploratory estimate
+EMP-0948,Sales,Sales Executive,0.9403248046385724,94.0,High Risk,Out-of-fold exploratory estimate
+EMP-0949,Research & Development,Manager,0.26519940721571206,26.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0950,Research & Development,Manufacturing Director,0.12129018272735259,12.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0951,Sales,Sales Executive,0.08892193290909264,8.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0952,Sales,Sales Executive,0.7116787132902576,71.2,High Risk,Out-of-fold exploratory estimate
+EMP-0953,Sales,Sales Representative,0.8063671516309237,80.6,High Risk,Out-of-fold exploratory estimate
+EMP-0954,Research & Development,Laboratory Technician,0.30147769922844053,30.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-0955,Research & Development,Manager,0.021015492970576775,2.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0956,Research & Development,Manager,0.014384891801085972,1.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0957,Human Resources,Manager,0.03878742927154648,3.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0958,Research & Development,Research Scientist,0.2186236755296184,21.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0959,Research & Development,Healthcare Representative,0.0070954705075228,0.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0960,Research & Development,Research Scientist,0.10536045737187183,10.5,Low Risk,Out-of-fold exploratory estimate
+EMP-0961,Sales,Sales Executive,0.08373205574270368,8.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0962,Research & Development,Research Scientist,0.7594978201295843,75.9,High Risk,Out-of-fold exploratory estimate
+EMP-0963,Human Resources,Manager,0.2505634459163371,25.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0964,Sales,Sales Executive,0.05378055909694197,5.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0965,Sales,Sales Executive,0.27764994671072674,27.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0966,Research & Development,Laboratory Technician,0.12653083144902372,12.7,Low Risk,Out-of-fold exploratory estimate
+EMP-0967,Research & Development,Manufacturing Director,0.4855313717359846,48.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0968,Research & Development,Laboratory Technician,0.18190792211930462,18.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0969,Sales,Sales Executive,0.6843035435809927,68.4,High Risk,Out-of-fold exploratory estimate
+EMP-0970,Research & Development,Manufacturing Director,0.023932126368717544,2.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0971,Sales,Sales Representative,0.24150125392070937,24.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0972,Research & Development,Manufacturing Director,0.3199030620019878,32.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0973,Research & Development,Laboratory Technician,0.031989703384092336,3.2,Low Risk,Out-of-fold exploratory estimate
+EMP-0974,Research & Development,Laboratory Technician,0.11133252472865027,11.1,Low Risk,Out-of-fold exploratory estimate
+EMP-0975,Sales,Sales Executive,0.657757252271032,65.8,High Risk,Out-of-fold exploratory estimate
+EMP-0976,Sales,Sales Executive,0.9200432011731985,92.0,High Risk,Out-of-fold exploratory estimate
+EMP-0977,Research & Development,Manufacturing Director,0.4823487990039849,48.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0978,Research & Development,Research Scientist,0.14796606693583156,14.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0979,Research & Development,Healthcare Representative,0.05291281573640624,5.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0980,Research & Development,Laboratory Technician,0.7519667939904245,75.2,High Risk,Out-of-fold exploratory estimate
+EMP-0981,Sales,Sales Representative,0.8094802759063614,80.9,High Risk,Out-of-fold exploratory estimate
+EMP-0982,Sales,Sales Executive,0.6409373253957552,64.1,High Risk,Out-of-fold exploratory estimate
+EMP-0983,Research & Development,Research Scientist,0.023016215445475184,2.3,Low Risk,Out-of-fold exploratory estimate
+EMP-0984,Research & Development,Healthcare Representative,0.13003019274228766,13.0,Low Risk,Out-of-fold exploratory estimate
+EMP-0985,Sales,Sales Executive,0.6378828751629257,63.8,High Risk,Out-of-fold exploratory estimate
+EMP-0986,Research & Development,Manufacturing Director,0.19378418344357215,19.4,Low Risk,Out-of-fold exploratory estimate
+EMP-0987,Sales,Sales Executive,0.3944862184547481,39.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-0988,Sales,Sales Executive,0.44228081339674447,44.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-0989,Research & Development,Research Scientist,0.34827964188268973,34.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-0990,Research & Development,Research Scientist,0.43292287253300527,43.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0991,Sales,Sales Executive,0.3201381219764719,32.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-0992,Sales,Sales Executive,0.7370882838314772,73.7,High Risk,Out-of-fold exploratory estimate
+EMP-0993,Research & Development,Healthcare Representative,0.0075871984983199425,0.8,Low Risk,Out-of-fold exploratory estimate
+EMP-0994,Sales,Sales Executive,0.412925550528482,41.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-0995,Research & Development,Manufacturing Director,0.29899504590431364,29.9,Low Risk,Out-of-fold exploratory estimate
+EMP-0996,Research & Development,Research Scientist,0.8297325577227748,83.0,High Risk,Out-of-fold exploratory estimate
+EMP-0997,Sales,Sales Executive,0.4167583177542514,41.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-0998,Research & Development,Research Scientist,0.5563457076354075,55.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-0999,Research & Development,Research Scientist,0.43762743930275116,43.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1000,Human Resources,Manager,0.019892890877180342,2.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1001,Research & Development,Laboratory Technician,0.6460197985460194,64.6,High Risk,Out-of-fold exploratory estimate
+EMP-1002,Research & Development,Laboratory Technician,0.44064367633543067,44.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1003,Research & Development,Manufacturing Director,0.35338098838153603,35.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1004,Research & Development,Laboratory Technician,0.7505619058193745,75.1,High Risk,Out-of-fold exploratory estimate
+EMP-1005,Research & Development,Laboratory Technician,0.1636883123962651,16.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1006,Human Resources,Human Resources,0.6093371156061731,60.9,High Risk,Out-of-fold exploratory estimate
+EMP-1007,Research & Development,Laboratory Technician,0.9059671340683724,90.6,High Risk,Out-of-fold exploratory estimate
+EMP-1008,Research & Development,Healthcare Representative,0.7747864507453416,77.5,High Risk,Out-of-fold exploratory estimate
+EMP-1009,Research & Development,Research Director,0.026898583049550537,2.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1010,Research & Development,Research Director,0.006030104360715792,0.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1011,Research & Development,Research Director,0.0003952880686631504,0.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1012,Sales,Sales Executive,0.6819846442649999,68.2,High Risk,Out-of-fold exploratory estimate
+EMP-1013,Sales,Sales Representative,0.8864669437091647,88.6,High Risk,Out-of-fold exploratory estimate
+EMP-1014,Sales,Sales Executive,0.29263615253841135,29.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1015,Research & Development,Research Director,0.22002127776280536,22.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1016,Research & Development,Research Scientist,0.11630422441639915,11.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1017,Research & Development,Research Scientist,0.5302484450150192,53.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1018,Research & Development,Laboratory Technician,0.391416134308768,39.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1019,Research & Development,Laboratory Technician,0.5431616560254715,54.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1020,Sales,Sales Executive,0.6647739560283644,66.5,High Risk,Out-of-fold exploratory estimate
+EMP-1021,Research & Development,Research Scientist,0.5102971960870643,51.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1022,Sales,Sales Representative,0.9219186887766819,92.2,High Risk,Out-of-fold exploratory estimate
+EMP-1023,Research & Development,Laboratory Technician,0.30586585516187365,30.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-1024,Research & Development,Research Scientist,0.07605190553183368,7.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1025,Research & Development,Research Director,0.012598205575530451,1.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1026,Sales,Sales Executive,0.1195873840060551,12.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1027,Sales,Sales Executive,0.07071222278233914,7.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1028,Research & Development,Laboratory Technician,0.33475215883362525,33.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1029,Research & Development,Research Scientist,0.45684652257607306,45.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-1030,Research & Development,Laboratory Technician,0.01490211393642776,1.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1031,Sales,Sales Executive,0.24472839758987497,24.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1032,Sales,Sales Executive,0.18011474898820473,18.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1033,Research & Development,Laboratory Technician,0.7397773062823964,74.0,High Risk,Out-of-fold exploratory estimate
+EMP-1034,Research & Development,Manufacturing Director,0.06967723477312844,7.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1035,Research & Development,Healthcare Representative,0.16416480333105682,16.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1036,Human Resources,Human Resources,0.2397811138941132,24.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1037,Research & Development,Laboratory Technician,0.9452824696333642,94.5,High Risk,Out-of-fold exploratory estimate
+EMP-1038,Research & Development,Manufacturing Director,0.5525081669089251,55.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1039,Sales,Sales Executive,0.1950220061838539,19.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1040,Human Resources,Human Resources,0.4385257313971182,43.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1041,Research & Development,Research Director,0.003449574211398219,0.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1042,Sales,Sales Executive,0.17506804190514946,17.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1043,Research & Development,Laboratory Technician,0.1421469148117088,14.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1044,Research & Development,Research Director,0.026579868900040268,2.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1045,Research & Development,Healthcare Representative,0.18882365386340308,18.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1046,Research & Development,Research Scientist,0.030682217262935626,3.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1047,Research & Development,Research Scientist,0.21747851044786892,21.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1048,Sales,Sales Executive,0.3823579181687002,38.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-1049,Sales,Sales Executive,0.2370620695288505,23.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1050,Sales,Sales Executive,0.2577225927439333,25.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1051,Research & Development,Laboratory Technician,0.6012534988656635,60.1,High Risk,Out-of-fold exploratory estimate
+EMP-1052,Sales,Sales Executive,0.5893988552687929,58.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1053,Research & Development,Research Scientist,0.18370948513704305,18.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1054,Research & Development,Research Scientist,0.014993609500552271,1.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1055,Research & Development,Healthcare Representative,0.004736842723425324,0.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1056,Research & Development,Research Director,0.23708743369266805,23.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1057,Sales,Sales Representative,0.687149748175208,68.7,High Risk,Out-of-fold exploratory estimate
+EMP-1058,Sales,Sales Executive,0.9857320966094884,98.6,High Risk,Out-of-fold exploratory estimate
+EMP-1059,Sales,Sales Executive,0.8960675119614706,89.6,High Risk,Out-of-fold exploratory estimate
+EMP-1060,Sales,Sales Representative,0.688660848678123,68.9,High Risk,Out-of-fold exploratory estimate
+EMP-1061,Research & Development,Laboratory Technician,0.9946897955820546,99.5,High Risk,Out-of-fold exploratory estimate
+EMP-1062,Sales,Sales Representative,0.279232663791627,27.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1063,Research & Development,Manufacturing Director,0.8575246078397485,85.8,High Risk,Out-of-fold exploratory estimate
+EMP-1064,Sales,Sales Executive,0.07651854469079986,7.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1065,Human Resources,Human Resources,0.055261048283541676,5.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1066,Research & Development,Healthcare Representative,0.16315098234193232,16.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1067,Research & Development,Laboratory Technician,0.6294690807483011,62.9,High Risk,Out-of-fold exploratory estimate
+EMP-1068,Sales,Sales Executive,0.47123101050392135,47.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1069,Research & Development,Laboratory Technician,0.9275457007647243,92.8,High Risk,Out-of-fold exploratory estimate
+EMP-1070,Research & Development,Research Scientist,0.3870073612006598,38.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-1071,Sales,Sales Executive,0.5588408692761845,55.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1072,Research & Development,Laboratory Technician,0.36241824053205834,36.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-1073,Research & Development,Laboratory Technician,0.1333717247872469,13.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1074,Research & Development,Manufacturing Director,0.339706889740249,34.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1075,Research & Development,Healthcare Representative,0.29298278426338553,29.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1076,Research & Development,Manager,0.0444772695084578,4.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1077,Research & Development,Manager,0.005096617163356031,0.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1078,Research & Development,Research Scientist,0.8463881172876911,84.6,High Risk,Out-of-fold exploratory estimate
+EMP-1079,Research & Development,Research Director,0.20162970425573382,20.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1080,Research & Development,Manufacturing Director,0.1832621995819152,18.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1081,Sales,Manager,0.08211463253650633,8.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1082,Research & Development,Healthcare Representative,0.18431882295495883,18.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1083,Research & Development,Laboratory Technician,0.6549210583800849,65.5,High Risk,Out-of-fold exploratory estimate
+EMP-1084,Research & Development,Laboratory Technician,0.5529700135148745,55.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1085,Sales,Sales Executive,0.7222217469227038,72.2,High Risk,Out-of-fold exploratory estimate
+EMP-1086,Research & Development,Research Scientist,0.3062478501062298,30.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-1087,Research & Development,Research Director,0.9839419603622261,98.4,High Risk,Out-of-fold exploratory estimate
+EMP-1088,Sales,Sales Representative,0.8796189158586547,88.0,High Risk,Out-of-fold exploratory estimate
+EMP-1089,Research & Development,Laboratory Technician,0.6137658075494181,61.4,High Risk,Out-of-fold exploratory estimate
+EMP-1090,Research & Development,Research Scientist,0.15905420035052836,15.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1091,Research & Development,Healthcare Representative,0.0495146790029965,5.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1092,Research & Development,Manufacturing Director,0.2536225525306413,25.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1093,Research & Development,Research Scientist,0.09863029549366523,9.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1094,Research & Development,Healthcare Representative,0.6940223205366318,69.4,High Risk,Out-of-fold exploratory estimate
+EMP-1095,Sales,Sales Executive,0.608232181123356,60.8,High Risk,Out-of-fold exploratory estimate
+EMP-1096,Research & Development,Laboratory Technician,0.7988251707908719,79.9,High Risk,Out-of-fold exploratory estimate
+EMP-1097,Human Resources,Manager,0.477591178058339,47.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1098,Research & Development,Laboratory Technician,0.8347718081066986,83.5,High Risk,Out-of-fold exploratory estimate
+EMP-1099,Research & Development,Healthcare Representative,0.04036387472490427,4.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1100,Research & Development,Healthcare Representative,0.3095195301874384,31.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1101,Sales,Sales Representative,0.2659079259061843,26.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1102,Research & Development,Research Scientist,0.14294923253947664,14.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1103,Sales,Sales Representative,0.7313804111019534,73.1,High Risk,Out-of-fold exploratory estimate
+EMP-1104,Sales,Sales Executive,0.1410677392045781,14.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1105,Research & Development,Research Scientist,0.43469600507577216,43.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1106,Sales,Sales Executive,0.29981168862322216,30.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1107,Sales,Sales Executive,0.3049538272882182,30.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1108,Human Resources,Human Resources,0.5426133455182346,54.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1109,Research & Development,Laboratory Technician,0.5117455091317974,51.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-1110,Sales,Sales Executive,0.6577554190936534,65.8,High Risk,Out-of-fold exploratory estimate
+EMP-1111,Research & Development,Laboratory Technician,0.8661002018641574,86.6,High Risk,Out-of-fold exploratory estimate
+EMP-1112,Research & Development,Manufacturing Director,0.027700619746943506,2.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1113,Research & Development,Manufacturing Director,0.05010204489163915,5.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1114,Research & Development,Research Scientist,0.16788171534535826,16.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1115,Research & Development,Research Scientist,0.48786156070730546,48.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1116,Research & Development,Research Scientist,0.8447333000565123,84.5,High Risk,Out-of-fold exploratory estimate
+EMP-1117,Sales,Manager,0.20609865224136278,20.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1118,Research & Development,Research Scientist,0.17926241036472332,17.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1119,Research & Development,Research Scientist,0.234948164416069,23.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1120,Sales,Sales Executive,0.15743980724062093,15.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1121,Sales,Sales Executive,0.40159564889197863,40.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-1122,Sales,Sales Executive,0.33418132441643983,33.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-1123,Research & Development,Laboratory Technician,0.47925584777954094,47.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1124,Research & Development,Healthcare Representative,0.6102380340584524,61.0,High Risk,Out-of-fold exploratory estimate
+EMP-1125,Sales,Sales Executive,0.1361089890241946,13.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1126,Research & Development,Healthcare Representative,0.041958754427452255,4.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1127,Sales,Manager,0.10888379581925607,10.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1128,Research & Development,Research Scientist,0.1234005581214862,12.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1129,Research & Development,Laboratory Technician,0.834956908126462,83.5,High Risk,Out-of-fold exploratory estimate
+EMP-1130,Research & Development,Manager,0.03859132064812387,3.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1131,Research & Development,Laboratory Technician,0.2479741453217388,24.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1132,Research & Development,Healthcare Representative,0.5845083035110629,58.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1133,Sales,Sales Executive,0.16709752847219309,16.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1134,Research & Development,Laboratory Technician,0.526521618030011,52.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-1135,Research & Development,Laboratory Technician,0.2673897398014287,26.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1136,Sales,Manager,0.12615333671793666,12.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1137,Research & Development,Laboratory Technician,0.931955692790816,93.2,High Risk,Out-of-fold exploratory estimate
+EMP-1138,Research & Development,Research Scientist,0.7550618873389893,75.5,High Risk,Out-of-fold exploratory estimate
+EMP-1139,Research & Development,Healthcare Representative,0.8566600498343057,85.7,High Risk,Out-of-fold exploratory estimate
+EMP-1140,Research & Development,Research Scientist,0.02515256513519015,2.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1141,Research & Development,Research Director,0.02317875960215619,2.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1142,Research & Development,Research Scientist,0.30413650137296483,30.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-1143,Research & Development,Laboratory Technician,0.8395829457644327,84.0,High Risk,Out-of-fold exploratory estimate
+EMP-1144,Sales,Sales Executive,0.7741522022323017,77.4,High Risk,Out-of-fold exploratory estimate
+EMP-1145,Sales,Sales Executive,0.6137729436618425,61.4,High Risk,Out-of-fold exploratory estimate
+EMP-1146,Research & Development,Manufacturing Director,0.6817205510868133,68.2,High Risk,Out-of-fold exploratory estimate
+EMP-1147,Research & Development,Manufacturing Director,0.09447522749614756,9.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1148,Research & Development,Laboratory Technician,0.20435038734848776,20.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1149,Research & Development,Manufacturing Director,0.14370944275828257,14.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1150,Research & Development,Laboratory Technician,0.08463439095252687,8.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1151,Research & Development,Research Scientist,0.035234561832615696,3.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1152,Research & Development,Manufacturing Director,0.3829948841546147,38.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1153,Research & Development,Research Scientist,0.19029914015286967,19.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1154,Sales,Sales Representative,0.9792072050683122,97.9,High Risk,Out-of-fold exploratory estimate
+EMP-1155,Human Resources,Manager,0.003323290010774646,0.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1156,Research & Development,Laboratory Technician,0.028787355181963684,2.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1157,Research & Development,Manufacturing Director,0.1378847734552085,13.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1158,Research & Development,Healthcare Representative,0.0013205912016500693,0.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1159,Research & Development,Manufacturing Director,0.21283322263859536,21.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1160,Research & Development,Manufacturing Director,0.3855412881624315,38.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-1161,Research & Development,Manufacturing Director,0.021526900300702784,2.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1162,Research & Development,Manufacturing Director,0.04320396318016334,4.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1163,Sales,Sales Executive,0.6230311425819163,62.3,High Risk,Out-of-fold exploratory estimate
+EMP-1164,Research & Development,Research Scientist,0.7000952893936152,70.0,High Risk,Out-of-fold exploratory estimate
+EMP-1165,Research & Development,Manufacturing Director,0.49085937404678176,49.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1166,Human Resources,Human Resources,0.7722118705225752,77.2,High Risk,Out-of-fold exploratory estimate
+EMP-1167,Research & Development,Manager,0.02606258402109873,2.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1168,Sales,Sales Executive,0.8780079809448343,87.8,High Risk,Out-of-fold exploratory estimate
+EMP-1169,Research & Development,Research Scientist,0.8711074104601981,87.1,High Risk,Out-of-fold exploratory estimate
+EMP-1170,Research & Development,Research Scientist,0.3449250091848522,34.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1171,Research & Development,Research Scientist,0.37243662594000765,37.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-1172,Research & Development,Laboratory Technician,0.9713405787095112,97.1,High Risk,Out-of-fold exploratory estimate
+EMP-1173,Sales,Sales Executive,0.7544917734786876,75.4,High Risk,Out-of-fold exploratory estimate
+EMP-1174,Research & Development,Healthcare Representative,0.07142253474419501,7.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1175,Research & Development,Manufacturing Director,0.005016191474439287,0.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1176,Research & Development,Manufacturing Director,0.12875399726896847,12.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1177,Research & Development,Research Director,0.03181209139691414,3.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1178,Research & Development,Research Director,0.0037319450800277045,0.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1179,Sales,Sales Representative,0.5209057557150495,52.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1180,Research & Development,Research Scientist,0.034065008722465484,3.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1181,Research & Development,Laboratory Technician,0.4092559298732466,40.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1182,Research & Development,Healthcare Representative,0.037855361295344794,3.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1183,Research & Development,Manufacturing Director,0.018889711145900077,1.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1184,Research & Development,Healthcare Representative,0.040962422253533914,4.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1185,Research & Development,Manager,0.0031448842264511457,0.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1186,Research & Development,Research Director,0.017704530971261914,1.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1187,Sales,Sales Executive,0.7668721278754173,76.7,High Risk,Out-of-fold exploratory estimate
+EMP-1188,Research & Development,Research Scientist,0.004608554533651742,0.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1189,Sales,Sales Executive,0.777767834771986,77.8,High Risk,Out-of-fold exploratory estimate
+EMP-1190,Sales,Sales Executive,0.024594003227453542,2.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1191,Research & Development,Research Scientist,0.022629549214555948,2.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1192,Sales,Sales Executive,0.2316127850945979,23.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1193,Research & Development,Laboratory Technician,0.6607415255978013,66.1,High Risk,Out-of-fold exploratory estimate
+EMP-1194,Research & Development,Laboratory Technician,0.5388053290151195,53.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1195,Sales,Manager,0.0131411586723638,1.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1196,Research & Development,Manager,0.03204641644977122,3.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1197,Sales,Sales Executive,0.4889212808424237,48.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1198,Sales,Sales Representative,0.7629728764095296,76.3,High Risk,Out-of-fold exploratory estimate
+EMP-1199,Sales,Sales Executive,0.12034968221940484,12.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1200,Research & Development,Healthcare Representative,0.3683660910796619,36.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1201,Human Resources,Human Resources,0.1770286146029592,17.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1202,Research & Development,Laboratory Technician,0.75332994178195,75.3,High Risk,Out-of-fold exploratory estimate
+EMP-1203,Research & Development,Laboratory Technician,0.10493481602395288,10.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1204,Research & Development,Healthcare Representative,0.07545699169672579,7.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1205,Sales,Sales Representative,0.7286079107400928,72.9,High Risk,Out-of-fold exploratory estimate
+EMP-1206,Research & Development,Laboratory Technician,0.3949048930977919,39.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1207,Research & Development,Laboratory Technician,0.02173346430775971,2.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1208,Research & Development,Research Scientist,0.7368007894531303,73.7,High Risk,Out-of-fold exploratory estimate
+EMP-1209,Research & Development,Laboratory Technician,0.05759433508357234,5.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1210,Research & Development,Healthcare Representative,0.009455686496525475,0.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1211,Research & Development,Laboratory Technician,0.02943257930912493,2.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1212,Sales,Sales Executive,0.30322538299984286,30.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1213,Research & Development,Research Scientist,0.21386972558176587,21.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1214,Sales,Sales Representative,0.5519881714623911,55.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-1215,Research & Development,Healthcare Representative,0.06057945556899824,6.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1216,Research & Development,Research Scientist,0.6500808576782717,65.0,High Risk,Out-of-fold exploratory estimate
+EMP-1217,Sales,Sales Executive,0.21012540782752867,21.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1218,Research & Development,Research Scientist,0.055565217477678605,5.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1219,Sales,Sales Executive,0.332945818022586,33.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1220,Research & Development,Laboratory Technician,0.3646779471884268,36.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1221,Sales,Sales Representative,0.5795730785662064,58.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1222,Research & Development,Healthcare Representative,0.02010536105471947,2.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1223,Human Resources,Human Resources,0.766855856990324,76.7,High Risk,Out-of-fold exploratory estimate
+EMP-1224,Sales,Sales Executive,0.9694407976830978,96.9,High Risk,Out-of-fold exploratory estimate
+EMP-1225,Research & Development,Laboratory Technician,0.2834597501942238,28.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1226,Research & Development,Research Director,0.6744192338439774,67.4,High Risk,Out-of-fold exploratory estimate
+EMP-1227,Research & Development,Research Scientist,0.7430013877936301,74.3,High Risk,Out-of-fold exploratory estimate
+EMP-1228,Research & Development,Laboratory Technician,0.13098306297913476,13.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1229,Human Resources,Human Resources,0.2571855276748138,25.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1230,Research & Development,Manufacturing Director,0.4480581625045365,44.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1231,Research & Development,Laboratory Technician,0.486442940169186,48.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-1232,Research & Development,Healthcare Representative,0.08582423037532093,8.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1233,Research & Development,Manufacturing Director,0.024648322233753305,2.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1234,Research & Development,Research Scientist,0.22488336561930133,22.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1235,Sales,Sales Executive,0.43628767060865414,43.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-1236,Sales,Sales Executive,0.13536137266690604,13.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1237,Sales,Sales Executive,0.7892114612250969,78.9,High Risk,Out-of-fold exploratory estimate
+EMP-1238,Sales,Sales Executive,0.8490304574846637,84.9,High Risk,Out-of-fold exploratory estimate
+EMP-1239,Research & Development,Laboratory Technician,0.6851112419483433,68.5,High Risk,Out-of-fold exploratory estimate
+EMP-1240,Research & Development,Manufacturing Director,0.42984194790699776,43.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1241,Research & Development,Laboratory Technician,0.08436735928746461,8.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1242,Sales,Sales Executive,0.35381686567320897,35.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-1243,Sales,Manager,0.598705966498204,59.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1244,Human Resources,Human Resources,0.17988450371098544,18.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1245,Research & Development,Research Scientist,0.20869486312124647,20.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1246,Human Resources,Human Resources,0.3136124267437283,31.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-1247,Human Resources,Human Resources,0.6970908243076435,69.7,High Risk,Out-of-fold exploratory estimate
+EMP-1248,Sales,Sales Executive,0.3733545424452285,37.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1249,Research & Development,Research Scientist,0.08826019633621655,8.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1250,Sales,Sales Representative,0.8522902206274149,85.2,High Risk,Out-of-fold exploratory estimate
+EMP-1251,Research & Development,Healthcare Representative,0.47751410963766516,47.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1252,Sales,Sales Executive,0.28829766256474865,28.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1253,Research & Development,Research Scientist,0.1007613177822399,10.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1254,Sales,Sales Executive,0.12283474826077126,12.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1255,Sales,Sales Executive,0.05849667956769851,5.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1256,Sales,Sales Executive,0.9769826504630378,97.7,High Risk,Out-of-fold exploratory estimate
+EMP-1257,Research & Development,Laboratory Technician,0.5266290722304813,52.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-1258,Sales,Sales Executive,0.3702882867688687,37.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1259,Research & Development,Research Scientist,0.5975386874874663,59.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1260,Research & Development,Healthcare Representative,0.04417845047492634,4.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1261,Research & Development,Research Scientist,0.07957206545260287,8.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1262,Research & Development,Healthcare Representative,0.6242281129820638,62.4,High Risk,Out-of-fold exploratory estimate
+EMP-1263,Research & Development,Research Scientist,0.9763969876618317,97.6,High Risk,Out-of-fold exploratory estimate
+EMP-1264,Research & Development,Laboratory Technician,0.29678871012119895,29.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1265,Research & Development,Research Director,0.024548475972287466,2.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1266,Research & Development,Research Scientist,0.03421116877880379,3.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1267,Research & Development,Laboratory Technician,0.12626484851036415,12.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1268,Sales,Sales Executive,0.016286201117187815,1.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1269,Research & Development,Manufacturing Director,0.1045888555421464,10.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1270,Human Resources,Human Resources,0.05363223495940586,5.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1271,Sales,Sales Executive,0.4648199574277413,46.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1272,Sales,Sales Representative,0.958844428415654,95.9,High Risk,Out-of-fold exploratory estimate
+EMP-1273,Research & Development,Laboratory Technician,0.09194390499315507,9.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1274,Research & Development,Laboratory Technician,0.7975482061725023,79.8,High Risk,Out-of-fold exploratory estimate
+EMP-1275,Sales,Sales Executive,0.8174401553946822,81.7,High Risk,Out-of-fold exploratory estimate
+EMP-1276,Research & Development,Manager,0.17839688171676085,17.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1277,Sales,Sales Executive,0.6243407365780679,62.4,High Risk,Out-of-fold exploratory estimate
+EMP-1278,Research & Development,Research Director,0.034598965862291026,3.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1279,Research & Development,Healthcare Representative,0.534951493368972,53.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1280,Research & Development,Research Scientist,0.3686733804543281,36.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1281,Human Resources,Human Resources,0.19928998116212848,19.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1282,Sales,Sales Executive,0.8193164295488641,81.9,High Risk,Out-of-fold exploratory estimate
+EMP-1283,Research & Development,Research Scientist,0.2925480998888764,29.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1284,Research & Development,Research Scientist,0.01669742144900799,1.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1285,Research & Development,Research Director,0.11234964716603531,11.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1286,Sales,Sales Executive,0.7888069267755297,78.9,High Risk,Out-of-fold exploratory estimate
+EMP-1287,Research & Development,Laboratory Technician,0.11353936374443592,11.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1288,Research & Development,Healthcare Representative,0.11123308941728496,11.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1289,Research & Development,Manufacturing Director,0.0023073613015784328,0.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1290,Human Resources,Human Resources,0.06605583850870074,6.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1291,Research & Development,Laboratory Technician,0.29092046451865394,29.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1292,Research & Development,Manufacturing Director,0.11104894947015037,11.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1293,Sales,Sales Executive,0.052989354011818555,5.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1294,Research & Development,Research Scientist,0.3737138802463452,37.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-1295,Research & Development,Healthcare Representative,0.36872753527664776,36.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1296,Sales,Sales Executive,0.27606061013303546,27.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1297,Research & Development,Manufacturing Director,0.38781398650804905,38.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1298,Human Resources,Human Resources,0.33444127978217314,33.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-1299,Research & Development,Healthcare Representative,0.02327279901627921,2.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1300,Research & Development,Healthcare Representative,0.008860278382418735,0.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1301,Sales,Sales Executive,0.11651478571588399,11.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1302,Sales,Manager,0.06131654751497002,6.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1303,Research & Development,Laboratory Technician,0.434792478134359,43.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1304,Research & Development,Manufacturing Director,0.6778883427607307,67.8,High Risk,Out-of-fold exploratory estimate
+EMP-1305,Research & Development,Healthcare Representative,0.23802678905147354,23.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1306,Research & Development,Research Scientist,0.031652602954768155,3.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1307,Sales,Sales Executive,0.5107014167897173,51.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1308,Research & Development,Research Scientist,0.05518157446865585,5.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1309,Sales,Sales Representative,0.8473586403374038,84.7,High Risk,Out-of-fold exploratory estimate
+EMP-1310,Sales,Sales Executive,0.39972594100466863,40.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1311,Research & Development,Research Director,0.4298431885470018,43.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1312,Research & Development,Research Scientist,0.3325848681832184,33.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1313,Human Resources,Human Resources,0.3219202511997366,32.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-1314,Human Resources,Human Resources,0.8992882341281142,89.9,High Risk,Out-of-fold exploratory estimate
+EMP-1315,Sales,Sales Executive,0.028518565965025774,2.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1316,Research & Development,Research Scientist,0.1949798653718933,19.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1317,Sales,Sales Executive,0.1624605504998821,16.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1318,Research & Development,Laboratory Technician,0.581692715936689,58.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-1319,Research & Development,Laboratory Technician,0.2136138043132978,21.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1320,Sales,Sales Executive,0.8496758197904798,85.0,High Risk,Out-of-fold exploratory estimate
+EMP-1321,Research & Development,Research Scientist,0.21366826407354242,21.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1322,Research & Development,Laboratory Technician,0.48601421744125983,48.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-1323,Research & Development,Manufacturing Director,0.00991666988535547,1.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1324,Human Resources,Human Resources,0.028422892292532392,2.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1325,Research & Development,Healthcare Representative,0.23281744308153235,23.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1326,Research & Development,Laboratory Technician,0.22614874337744525,22.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1327,Sales,Sales Executive,0.9711853313391228,97.1,High Risk,Out-of-fold exploratory estimate
+EMP-1328,Sales,Sales Executive,0.02116380174371012,2.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1329,Sales,Sales Representative,0.4335403394223063,43.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-1330,Human Resources,Human Resources,0.6238459589222543,62.4,High Risk,Out-of-fold exploratory estimate
+EMP-1331,Research & Development,Manager,0.12978639307362258,13.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1332,Research & Development,Research Director,0.06754765100209019,6.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1333,Research & Development,Research Scientist,0.950639007646495,95.1,High Risk,Out-of-fold exploratory estimate
+EMP-1334,Sales,Sales Executive,0.02928323478869666,2.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1335,Research & Development,Research Scientist,0.5634012673359112,56.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1336,Research & Development,Research Scientist,0.08118204570558392,8.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1337,Research & Development,Research Scientist,0.20942977626404768,20.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1338,Sales,Sales Representative,0.5685196154496394,56.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1339,Sales,Sales Representative,0.7941083242244142,79.4,High Risk,Out-of-fold exploratory estimate
+EMP-1340,Research & Development,Research Scientist,0.9457181604548357,94.6,High Risk,Out-of-fold exploratory estimate
+EMP-1341,Sales,Sales Executive,0.5479630341364906,54.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1342,Research & Development,Laboratory Technician,0.27320611812590245,27.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1343,Sales,Sales Executive,0.35080831318747896,35.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1344,Research & Development,Laboratory Technician,0.5066234176161456,50.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-1345,Research & Development,Research Scientist,0.345994908339445,34.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-1346,Research & Development,Manufacturing Director,0.6007437464151928,60.1,High Risk,Out-of-fold exploratory estimate
+EMP-1347,Research & Development,Manufacturing Director,0.07315276885048975,7.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1348,Human Resources,Human Resources,0.5899912559548908,59.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1349,Research & Development,Manager,0.18001192678810965,18.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1350,Research & Development,Research Scientist,0.9187780045825288,91.9,High Risk,Out-of-fold exploratory estimate
+EMP-1351,Sales,Sales Executive,0.08631862771924169,8.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1352,Research & Development,Manager,0.032348120729244485,3.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1353,Research & Development,Healthcare Representative,0.055476900325531237,5.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1354,Research & Development,Research Scientist,0.6662517399923583,66.6,High Risk,Out-of-fold exploratory estimate
+EMP-1355,Research & Development,Laboratory Technician,0.30660361854756496,30.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-1356,Sales,Sales Executive,0.608174683535674,60.8,High Risk,Out-of-fold exploratory estimate
+EMP-1357,Sales,Sales Executive,0.15385317641236926,15.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1358,Research & Development,Research Director,0.2317343740397727,23.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1359,Sales,Sales Executive,0.2136950066796927,21.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1360,Sales,Sales Executive,0.4964846083691314,49.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-1361,Research & Development,Laboratory Technician,0.6964441248716857,69.6,High Risk,Out-of-fold exploratory estimate
+EMP-1362,Research & Development,Laboratory Technician,0.1365504889193738,13.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1363,Research & Development,Healthcare Representative,0.38659614725793096,38.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-1364,Sales,Sales Executive,0.4680327157063039,46.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1365,Sales,Sales Executive,0.34460190653027073,34.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1366,Sales,Sales Representative,0.9664330055248477,96.6,High Risk,Out-of-fold exploratory estimate
+EMP-1367,Sales,Sales Executive,0.275722169887379,27.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1368,Research & Development,Research Scientist,0.3395943600563133,34.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1369,Research & Development,Research Scientist,0.8128447850841314,81.3,High Risk,Out-of-fold exploratory estimate
+EMP-1370,Sales,Sales Executive,0.7706179982395044,77.1,High Risk,Out-of-fold exploratory estimate
+EMP-1371,Research & Development,Research Scientist,0.023161403818773872,2.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1372,Sales,Sales Executive,0.42527146415336253,42.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1373,Research & Development,Manufacturing Director,0.41096607289315423,41.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1374,Research & Development,Research Scientist,0.3397516303641827,34.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1375,Sales,Manager,0.14341132917333424,14.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1376,Research & Development,Research Scientist,0.8402050881229629,84.0,High Risk,Out-of-fold exploratory estimate
+EMP-1377,Research & Development,Research Scientist,0.020383433317527035,2.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1378,Research & Development,Research Director,0.07649961096926944,7.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1379,Sales,Sales Executive,0.5209276712612684,52.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1380,Human Resources,Human Resources,0.9790867175043781,97.9,High Risk,Out-of-fold exploratory estimate
+EMP-1381,Sales,Sales Executive,0.4655609377503296,46.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-1382,Research & Development,Research Scientist,0.052471944551345975,5.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1383,Research & Development,Research Scientist,0.10158777205971949,10.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1384,Research & Development,Laboratory Technician,0.14089642278124193,14.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1385,Sales,Sales Executive,0.5935918044853352,59.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-1386,Sales,Sales Executive,0.041837341755265836,4.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1387,Research & Development,Laboratory Technician,0.44815104607891426,44.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1388,Research & Development,Healthcare Representative,0.16606094392276277,16.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1389,Research & Development,Healthcare Representative,0.0046873092940246,0.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1390,Research & Development,Research Scientist,0.32119849437891923,32.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1391,Research & Development,Laboratory Technician,0.7694692872752932,76.9,High Risk,Out-of-fold exploratory estimate
+EMP-1392,Sales,Sales Representative,0.9440099169971286,94.4,High Risk,Out-of-fold exploratory estimate
+EMP-1393,Sales,Sales Executive,0.08350137868970021,8.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1394,Sales,Sales Executive,0.05711493972750951,5.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1395,Research & Development,Manufacturing Director,0.358192994391909,35.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1396,Sales,Sales Executive,0.6920684790365963,69.2,High Risk,Out-of-fold exploratory estimate
+EMP-1397,Sales,Sales Executive,0.9635175374938915,96.4,High Risk,Out-of-fold exploratory estimate
+EMP-1398,Research & Development,Research Scientist,0.07391402309764317,7.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1399,Research & Development,Healthcare Representative,0.010021734805896892,1.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1400,Research & Development,Healthcare Representative,0.026722691695079823,2.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1401,Human Resources,Human Resources,0.6667898686875574,66.7,High Risk,Out-of-fold exploratory estimate
+EMP-1402,Human Resources,Manager,0.26717126227036275,26.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1403,Research & Development,Laboratory Technician,0.28085384474585967,28.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1404,Sales,Sales Executive,0.9279794771184423,92.8,High Risk,Out-of-fold exploratory estimate
+EMP-1405,Research & Development,Research Scientist,0.27147676736325416,27.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1406,Research & Development,Research Director,0.007063103448580524,0.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1407,Research & Development,Manufacturing Director,0.6651249051459132,66.5,High Risk,Out-of-fold exploratory estimate
+EMP-1408,Research & Development,Healthcare Representative,0.4621489421974396,46.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-1409,Research & Development,Laboratory Technician,0.15129320377870112,15.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1410,Research & Development,Laboratory Technician,0.7672691744122374,76.7,High Risk,Out-of-fold exploratory estimate
+EMP-1411,Sales,Sales Executive,0.14029402674381286,14.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1412,Human Resources,Human Resources,0.44278279728762,44.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1413,Research & Development,Laboratory Technician,0.052212091914517894,5.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1414,Research & Development,Laboratory Technician,0.5005042287756267,50.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1415,Research & Development,Healthcare Representative,0.2455745066362428,24.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1416,Research & Development,Laboratory Technician,0.22236116950780624,22.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1417,Sales,Sales Executive,0.03611803658965358,3.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1418,Sales,Sales Representative,0.3472230549906452,34.7,Medium Risk,Out-of-fold exploratory estimate
+EMP-1419,Research & Development,Manufacturing Director,0.5032727875512346,50.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1420,Research & Development,Research Scientist,0.7065982366599931,70.7,High Risk,Out-of-fold exploratory estimate
+EMP-1421,Research & Development,Research Scientist,0.039258554580795677,3.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1422,Research & Development,Research Director,0.0032725451440843525,0.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1423,Research & Development,Laboratory Technician,0.7678888996394608,76.8,High Risk,Out-of-fold exploratory estimate
+EMP-1424,Research & Development,Research Scientist,0.10305366484255259,10.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1425,Research & Development,Research Scientist,0.031305494823544736,3.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1426,Research & Development,Healthcare Representative,0.48133535494548035,48.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1427,Research & Development,Laboratory Technician,0.7798958985813924,78.0,High Risk,Out-of-fold exploratory estimate
+EMP-1428,Research & Development,Laboratory Technician,0.5039473615141026,50.4,Medium Risk,Out-of-fold exploratory estimate
+EMP-1429,Sales,Sales Representative,0.6391789031559288,63.9,High Risk,Out-of-fold exploratory estimate
+EMP-1430,Research & Development,Research Scientist,0.2773368742630599,27.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1431,Research & Development,Research Director,0.02698239591543643,2.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1432,Sales,Sales Executive,0.08236894229795547,8.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1433,Research & Development,Research Director,0.064234163136102,6.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1434,Sales,Sales Executive,0.5517906635703881,55.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-1435,Sales,Sales Representative,0.14983440622562974,15.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1436,Research & Development,Research Scientist,0.6630496484910641,66.3,High Risk,Out-of-fold exploratory estimate
+EMP-1437,Sales,Sales Representative,0.9462434931515626,94.6,High Risk,Out-of-fold exploratory estimate
+EMP-1438,Research & Development,Manager,0.009493236212655208,0.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1439,Sales,Sales Representative,0.9452167183543635,94.5,High Risk,Out-of-fold exploratory estimate
+EMP-1440,Sales,Sales Executive,0.10842333003729605,10.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1441,Research & Development,Manufacturing Director,0.04581135273462795,4.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1442,Research & Development,Healthcare Representative,0.0033765478292408545,0.3,Low Risk,Out-of-fold exploratory estimate
+EMP-1443,Research & Development,Research Scientist,0.5852460246466746,58.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1444,Research & Development,Manager,0.30277196226875636,30.3,Medium Risk,Out-of-fold exploratory estimate
+EMP-1445,Research & Development,Laboratory Technician,0.38529233006693564,38.5,Medium Risk,Out-of-fold exploratory estimate
+EMP-1446,Research & Development,Manufacturing Director,0.06587538219182801,6.6,Low Risk,Out-of-fold exploratory estimate
+EMP-1447,Sales,Sales Executive,0.038363905704624675,3.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1448,Sales,Sales Executive,0.04893499574451171,4.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1449,Sales,Sales Executive,0.030524801952844953,3.1,Low Risk,Out-of-fold exploratory estimate
+EMP-1450,Research & Development,Research Scientist,0.4095282260040402,41.0,Medium Risk,Out-of-fold exploratory estimate
+EMP-1451,Human Resources,Human Resources,0.4482108092427484,44.8,Medium Risk,Out-of-fold exploratory estimate
+EMP-1452,Sales,Sales Executive,0.05920122375302981,5.9,Low Risk,Out-of-fold exploratory estimate
+EMP-1453,Sales,Sales Executive,0.21358498304276216,21.4,Low Risk,Out-of-fold exploratory estimate
+EMP-1454,Sales,Sales Executive,0.32207920751382096,32.2,Medium Risk,Out-of-fold exploratory estimate
+EMP-1455,Sales,Sales Executive,0.37113817184895775,37.1,Medium Risk,Out-of-fold exploratory estimate
+EMP-1456,Research & Development,Research Scientist,0.1124668441731059,11.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1457,Research & Development,Healthcare Representative,0.3787557766071069,37.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1458,Research & Development,Research Scientist,0.03733829788918542,3.7,Low Risk,Out-of-fold exploratory estimate
+EMP-1459,Research & Development,Research Scientist,0.02788287268964481,2.8,Low Risk,Out-of-fold exploratory estimate
+EMP-1460,Research & Development,Laboratory Technician,0.9066107902189902,90.7,High Risk,Out-of-fold exploratory estimate
+EMP-1461,Research & Development,Research Scientist,0.6828564309722096,68.3,High Risk,Out-of-fold exploratory estimate
+EMP-1462,Sales,Sales Executive,0.78935039071718,78.9,High Risk,Out-of-fold exploratory estimate
+EMP-1463,Sales,Sales Executive,0.5993309416877236,59.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1464,Research & Development,Manufacturing Director,0.09460110735014948,9.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1465,Sales,Sales Representative,0.43939685513396926,43.9,Medium Risk,Out-of-fold exploratory estimate
+EMP-1466,Research & Development,Laboratory Technician,0.18195233976506392,18.2,Low Risk,Out-of-fold exploratory estimate
+EMP-1467,Research & Development,Healthcare Representative,0.05998113033564373,6.0,Low Risk,Out-of-fold exploratory estimate
+EMP-1468,Research & Development,Manufacturing Director,0.5257884027818095,52.6,Medium Risk,Out-of-fold exploratory estimate
+EMP-1469,Sales,Sales Executive,0.0947513456480521,9.5,Low Risk,Out-of-fold exploratory estimate
+EMP-1470,Research & Development,Laboratory Technician,0.2333892550084969,23.3,Low Risk,Out-of-fold exploratory estimate

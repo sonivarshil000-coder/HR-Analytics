@@ -1,0 +1,5 @@
+{
+  "selected_model": "Logistic Regression",
+  "selection_method": "mean of 5-fold training CV F1, recall, ROC-AUC, PR-AUC",
+  "test_set_used_for_selection": false
+}
